@@ -1,0 +1,917 @@
+# ECDICT (MIT) 常用词 英→中释义 — lua/cand_hint_filter.lua
+babble	vi. 牙牙学语, 喋喋不休
+babe	n. 小孩, 天真幼稚的人
+baby	n. 婴孩
+babysit	vi. (代人临时)照看婴孩
+bach	n. 单身汉
+bachelor	n. 单身汉, 学士
+back	a. 后面的
+backbencher	n. 后座议员
+backbone	n. 脊椎, 志气, 骨干, 支柱
+backcountry	n. 偏僻地区；边远地区；穷乡僻壤
+backdrop	n. 背景幕, 背景
+backer	n. 援助者, 支持者
+backfire	n. 逆火, 回火, 放火
+background	n. 背景, 背景资料
+backing	n. 后退, 衬背, 后援, 支持者
+backlash	n. 后冲, 强烈反对
+backlog	n. 积压待办的事务, 积压而未交付的订货, 积压的工作
+backpack	n. 远足用的背包；双肩背包, 背包
+backseat	n. 后座, 次要位置
+backside	n. 背部, 背后, 后方
+backstage	adv. 在后台, 向后台
+backup	n. 倒车, 后退, 后援, 支持, 阻塞
+backward	adv. 向后地, 相反地
+backwards	adv. 向后
+backwater	n. 死水, 滞水, 停滞, 回水
+backyard	n. 后院, 后庭
+bacon	n. 熏猪肉
+bacteria	pl. 细菌
+bacterial	a. 细菌的
+bacterium	n. 细菌
+bad	a. 坏的
+badge	n. 徽章, 标记
+badger	n. 獾, 獾皮毛
+badly	adv. 严重地, 恶劣地, 极度地
+badminton	n. 羽毛球运动
+baffle	vt. 困惑, 为难, 使挫折
+bag	n. 袋子, 袋状物
+bagel	n. 百吉饼（先蒸后烤的发面圈）；[俚]（体育比赛中）零蛋
+baggage	n. 行李
+baggy	a. 袋状的, 松垂的
+bail	n. 保释, 拎环, 杓, 栅栏
+bailey	n. 城郭, 外栅
+bailiff	n. 法警, 郡副司法长官, 乡长
+bailout	跳伞
+bait	n. 饵
+bake	vt. 烘焙, 烤
+baked	a. 烘焙的；烤的
+baker	n. 面包师
+bakery	n. 面包店
+baking	n. 烘焙, 一次烘焙的量
+balance	n. 平衡, 差额
+balanced	a. 公平的, 平衡的
+balancing	[计] 平衡, 均衡, 结算
+balcony	n. 阳台, 戏院楼厅
+bald	a. 秃头的, 光秃的, 单调的, 赤裸的
+balding	a. 变秃的
+baldwin	n. 鲍尔温苹果；鲍尔温（姓氏）
+bale	n. 包, 捆, 货物, 灾难
+balk	n. 障碍, 错误, 失败
+ball	n. 球, 舞会, 球状物
+ballad	n. 歌谣
+ballast	n. 压载物, 压舱物
+ballerina	n. 芭蕾舞女演员
+ballet	n. 芭蕾舞
+ballistic	a. 弹道的
+balloon	n. 气球
+ballot	n. 投票, 投票用纸, 抽签
+ballpark	n. （美）棒球场；活动领域；可变通范围
+ballplayer	n. 棒球手
+ballroom	n. 舞厅, 跳舞场
+balm	n. 镇痛软膏, 香膏
+balsamic	a. 香膏质的, 如香油的, 镇静的
+bamboo	n. 竹子
+ban	n. 禁令
+banal	a. 平凡的, 陈腐的
+banana	n. 香蕉
+band	n. 带子, 队, 乐队
+bandage	n. 绷带
+bandit	n. 强盗
+bandwagon	n. 乐队彩车, 流行
+bandwidth	n. 频带宽度, 通带宽度
+bang	n. 重击, 突然巨响, 刘海
+banish	vt. 驱逐, 消除
+banjo	n. 班卓琴
+bank	n. 银行, 堤, 岸
+banker	n. 银行家, 庄家
+banking	n. 银行业务
+banknote	n. 钞票
+bankrupt	n. 破产者
+bankruptcy	n. 破产者
+banks	n. 银行；斜床；岸, 堤（bank的复数形式）
+banned	a. 被禁的
+banner	n. 旗帜
+banquet	n. 宴会
+banter	n. 戏谑, 嘲弄
+baptism	n. 浸礼, 洗礼
+baptize	vt. 施洗礼, 使经受考验, 命名
+bar	n. 条, 棒, 酒吧, 栅, 障碍物
+barbara	n. 芭芭拉（女子名）
+barbarian	n. 野蛮人
+barbaric	a. 野蛮的, 粗野的
+barbecue	n. 烤肉
+barbed	a. 有倒刺的
+barber	n. 理发师
+bare	a. 赤裸的, 缺少的, 无遮蔽的, 坦率的
+barefoot	a. 赤脚的
+barely	adv. 几乎不
+bargain	n. 交易, 买卖协定, 特价商品
+bargaining	n. 讨价还价, 谈判, 交涉
+barge	n. 驳船
+baritone	n. 男中音, 男中音歌手, 低音铜管乐器
+bark	n. 树皮, 吠声
+barker	n. 招徕顾客的人, 剥树皮者
+barley	n. 大麦
+barman	n. 酒吧间男招待
+barn	n. 谷仓
+barnard	n. 巴纳德（男子名）
+barnes	n. 巴尔内斯（姓氏）
+barney	n. [口]大吵大闹；拉曳器
+barometer	n. 气压计
+baron	n. 男爵
+baroque	n. 巴罗克风格, 巴罗克式
+barrack	n. 兵舍, 军营
+barracks	n. 兵营, 营房；简陋的房子；警察所（barrack的复数）
+barrage	n. 弹幕, 掩护炮火
+barrel	n. 桶
+barren	a. 不育的, 贫瘠的
+barrett	n. 巴雷特（男子名）
+barricade	n. 路障, 障碍
+barrier	n. 障碍, 栅栏
+barring	prep. 不包括, 除非
+barrister	n. 出庭律师, 律师
+barrow	n. 搬运架, 手推车, 古墓
+bartender	n. 酒保, 酒吧侍者
+barter	n. 物物交换, 实物交易
+barton	n. 庄园内的农场, 农家庭院
+basal	a. 基础的, 基本的
+base	n. 底部, 垒, 基础, 基地
+baseball	n. 棒球
+based	v. 立基于, 以…为基础（base的过去式和过去分词）
+baseline	n. 基线, 基准
+baseman	n. 守垒员
+basement	n. 地下室, 墙脚
+bash	v. 猛击, 打坏
+basic	n. 基本原理, 要素, 基本规律
+basically	adv. 基本上, 主要地
+basics	n. 最简单但最重要的部分, 基本, 基础训练
+basil	n. 罗勒属植物
+basilica	n. 长方形廊柱大厅, 长方形教堂
+basin	n. 盆, 盆地
+basis	n. 基础, 主要成分
+bask	vi. 晒太阳, 感到舒适
+basket	n. 篮, 篮子
+basketball	n. 篮球
+bass	n. 低沉的声音, 男低音, 椴树
+bastard	n. 私生子, 劣货
+bastion	n. 棱堡, 阵地工事
+bat	n. 蝙蝠, 球棒
+batch	n. 一次所烘的面包, 一次所制之量, 一组, 批, 成批, …
+bates	贝茨
+bath	n. 沐浴, 浴室
+bathe	vt. 沐浴, 用水洗
+bathing	n. 游泳, 洗海水澡
+bathrobe	n. 浴衣
+bathroom	n. 浴室, 厕所
+bathtub	n. 浴缸
+baton	n. 指挥棒, 接力棒, 警棍
+batsman	n. 击球手
+battalion	n. 营, 军队, 集团
+batter	v. 连续猛打（尤其指妇女），猛击
+battered	a. 磨损的；弄垮的；破旧的；受到虐待的
+battery	n. 电池, 殴打
+batting	n. 击球, 球棒的使用, 棉絮
+battle	n. 战役
+battlefield	n. 战场, 沙场
+battleground	n. 战场, 战地
+battleship	n. 战列舰, 主力舰
+batty	a. 疯癫的, 古怪的, 蝙蝠的
+bawl	n. 大叫声
+baxter	n. 巴克斯特（公司名称）
+bay	n. 海湾, 狗吠声, 月桂
+bayonet	n. 刺刀
+bazaar	n. 集市, 市场, 义卖市场
+be	v. 是, 表示, 在
+beach	n. 海滩
+beacon	n. 烽火, 灯塔
+bead	n. 珠子, 滴
+beaded	a. 珠状的；饰以珠的
+beak	n. 鸟嘴, 喙
+beam	n. 横梁, 杆, 光线, 容光焕发
+bean	n. 豆子
+bear	n. 熊
+beard	n. 胡须
+bearded	a. 有须的, 有胡子的
+bearer	n. 带信人, 票据持有人, 搬运者
+bearing	n. 举止, 轴承, 忍受, 关系, 意义, 方向, 生育
+beast	n. 畜生, 动物, 野兽, 兽性
+beat	n. 心跳(声), 打, 敲打声, 拍子
+beat-up	a. 破旧的
+beaten	a. 被打败了的, 筋疲力竭的, 敲平的, 踏平的
+beaten-up	a. 破旧的
+beater	n. 打的人, 拍打树丛惊起猎物的人, 搅拌器
+beating	n. 打, 挫败, 搏动
+beatrice	n. 比阿特丽斯（女子名）；碧翠斯（女子名）
+beaumont	n. 博蒙特（姓氏）；博蒙特镇
+beautiful	a. 美丽的
+beautifully	adv. 美好地, 漂亮地
+beauty	n. 美, 美人
+beaver	n. 海狸(毛皮)
+because	conj. 因为
+beck	n. 点头示意, 招手, 小河
+becker	n. 贝克尔（美国经济学家）
+beckon	v. 招手示意, 召唤, 吸引
+becky	n. [口]上挂钩
+become	vi. 变成, 变得
+bed	n. 床, 睡眠处, 河床, 底座, 路基, 一层
+bedding	n. 被褥, 寝具, 床上用品, 基床
+bedford	n. 贝德福德（英格兰一郡及该郡之首府）；贝德福德（美国俄亥俄…
+bedrock	n. 基岩, 基本原理, 基础
+bedroom	n. 卧室
+bedside	n. 床边
+bedtime	n. 就寝时间
+bee	n. 蜜蜂, 聚会
+beech	n. 山毛榉
+beef	n. 牛肉, 肌肉
+beep	n. 短而尖的声音, 嘟
+beer	n. 啤酒
+beet	n. 甜菜(根)
+beetle	n. 甲虫, 大槌
+beetroot	n. 甜菜根
+befall	v. 降临(于)
+befit	vt. 适合于, 适宜于
+before	prep. 在...之前
+beforehand	adv. 预先
+befriend	vt. 待人如友, 扶助
+beg	v. 乞求, 乞讨, 请求
+beggar	n. 乞丐
+begin	v. 开始
+beginner	n. 初学者
+beginning	n. 开始
+behalf	n. 利益, 方面
+behave	vi. 举止端正, 行为规矩
+behavior	n. 行为, 举止
+behavioral	a. 行为的
+behaviour	n. 行为, 举止
+behavioural	a. 行为的
+behemoth	n. 庞然大物
+behind	adv. 在后地
+behind-the-scenes	a. 幕后的
+behold	vt. 看到, 注视
+beige	a. 淡棕色的
+being	n. 存在, 性质, 生命, 人, 生物, be的现在分词
+belated	a. 迟来的
+belatedly	adv. 延迟地；延续地
+belch	vi. 打嗝, 喷吐
+beleaguered	v. 围攻（beleaguer的过去式和过去分词）
+belie	vt. 掩饰, 与...不符, 使失望
+belief	n. 信念, 相信, 信仰
+believable	a. 可信的
+believe	v. 相信
+believer	n. 信徒
+belittle	vt. 轻视, 贬低
+bell	n. 铃, 钟
+bella	n. 贝拉（女子名, 等于Arabella, Isabella）
+belle	n. 美女
+belligerent	a. 好战的, 交战的, 交战国的
+bellow	v. 怒吼
+belly	n. 腹部, 食欲
+belong	vi. 属于, 合适
+belongings	n. 财产, 所有物, 相关事物
+beloved	a. 心爱的
+below	prep. 在下面
+belt	n. 带子, 地带
+beluga	n. 大白鳇, 白鲸
+bemoan	vt. 哀悼, 惋惜, 认为遗憾, 哀叹
+bemused	a. 困惑的, 发呆的
+ben	n. 内室
+bench	n. 长椅子
+benchmark	[计] 基准程序; 基准
+bend	vi. 变弯曲, 屈服
+beneath	prep. 在...下方
+benedict	n. 新婚男人
+benefactor	n. 恩人, 捐助者, 施主
+beneficial	a. 有益的, 受益的
+beneficiary	n. 受惠者, 受益人
+benefit	n. 利益
+benevolent	a. 善意的, 慈善的
+benign	a. 善良的, 良性的
+benjamin	[医] 安息香
+bennett	n. 班尼特（男子名, 等于Benedict）
+benny	n. 安非他明(药片)
+benson	n. 班森（男子名）
+bent	a. 弯曲的, 决心的
+bequeath	vt. 遗赠, 遗留
+bequest	n. 遗赠物, 遗产, 遗赠
+berate	vt. 严责
+bereaved	a. 丧失亲人的
+bereavement	n. 丧亲, 丧友
+bereft	a. 缺少的, 丧失的, 失去亲人的
+beret	n. 贝雷帽
+berkeley	n. 伯克利（姓氏）；贝克莱（爱尔兰主教及哲学家）；伯克利（美…
+bernard	n. 伯纳德（男子名）
+bernice	n. 柏妮丝（女子名）
+bernie	n. 伯尼（男子名）；[俚]可卡因（等于cocaine）
+berry	n. 浆果
+bert	n. 伯特（男子名, 等于Burt）
+berth	n. 船岸之间的水区, 锚地, 卧铺
+berwick	n. 贝里克郡（英国苏格兰原郡名）；伯威克（墨尔本东南40公里）
+beryl	n. 绿玉, 绿宝石
+beset	vt. 围绕, 使苦恼, 镶嵌
+beside	prep. 在旁边
+besides	prep. 除...之外
+besiege	vt. 围攻, 包围
+best	a. 最好的
+best-selling	a. 最畅销的, 畅销作品的
+bestow	vt. 授予, 使用, 贮藏, 留宿
+bet	n. 打赌, 赌注
+beta	n. 希腊字母表的第二个字母
+betray	vt. 出卖, 背叛, 辜负, 暴露
+betrayal	n. 背叛, 辜负
+better	a. 较好的
+betting	n. 打赌
+betty	n. 贝蒂（女子名）
+between	prep. 在...之间
+beverage	n. 饮料
+beware	v. 小心, 谨防
+bewildered	a. 困惑的; 晕眩的; 混乱的; 不知所措的
+bewildering	a. 令人困惑的, 使人昏乱的
+bewilderment	n. 困惑, 昏乱
+beyond	prep. 超过, 在那一边, 迟于
+bias	n. 偏见, 斜纹
+biased	a. 有偏见的
+bible	n. 圣经
+biblical	a. 圣经的
+bibliography	n. 参考书目
+biceps	n. 二头肌, 臂部肌肉
+bicker	vi. 斗嘴, 潺潺而流, 闪动
+bicycle	n. 自行车
+bid	n. 出价
+bidder	n. 出价人, 投标人
+bidding	n. 命令, 邀请, 出价
+big	a. 大的, 重要的
+bigotry	n. 盲从, 偏见, 偏执的行为(或态度)
+bike	n. 自行车, 脚踏车
+biker	n. 骑自行车/摩托车的人
+bikini	n. 大爆炸, 比基尼泳装
+bilateral	a. 有两边的, 双边的, 双方的
+bile	n. 胆汁, 坏脾气, 暴躁
+biliary	a. 胆汁的, 输送胆汁的, 由于肝功能障碍引起的
+bilingual	a. 双语的
+bill	n. 帐单, 清单, 钞票, 鸟嘴, 广告, 法案, 票据
+billboard	n. 广告牌, 布告板
+billing	n. 节目次序, 广告
+billion	num. 十亿, 十亿个
+billionaire	n. 亿万富翁
+billow	n. 巨浪
+billy	n. 警棍, 伙伴
+bimbo	n. 男人(尤指彪形大汉), 女人
+bin	n. (贮存谷物等的)容器, 箱子
+binary	a. 由两部分组成的, 二进位的, 二元的
+bind	vt. 绑, 约束, 装订, 包扎, 使结合
+binder	n. 捆缚者, 用以绑缚之物, 活页夹
+binding	n. 装订
+binge	n. 狂闹, 狂欢
+bingo	n. 宾戈(一种赌博游戏), 烈酒
+binoculars	n. 双目镜, 双筒镜
+biochemical	a. 生物化学的
+biochemistry	n. 生物化学
+biodiversity	n. 生物多样性
+biographer	n. 传记作者
+biographical	a. 传记的
+biography	n. 传记
+biological	a. 生物学的
+biologically	adv. 生物学, 生态学
+biologist	n. 生物学家
+biology	n. 生物学
+biomass	n. 生物量
+biomedical	a. 生物医学
+biopsy	n. 活组织检查
+biosolids	n. 生物固体（从处理过废水中取得的固体或半固体材料, 常用作…
+biosphere	n. 生物圈
+biotech	n. 生物技术
+biotechnology	n. 生物工艺学；生物技术
+bipartisan	a. 两党连立的
+bipolar	a. 有两极的, 双极的
+birch	n. 桦树, 桦木, 桦条
+bird	n. 鸟, 羽毛球
+birdie	n. 小鸟
+birds	n. 鸟类；禽（bird的复数）
+birth	n. 出生, 起源
+birthday	n. 生日
+birthplace	n. 诞生地
+biscuit	n. 饼干
+bisexual	a. 两性的, 雌雄同体的
+bishop	n. 主教, (国际象棋中的)象, 热果子酒
+bison	n. 野牛
+bistro	n. 小酒馆, 夜总会
+bit	n. 少量, 马嚼子, 辅币
+bitch	n. 母狗, 母狼, 母狐
+bite	n. 咬, 一口
+biting	a. 刺痛的, 辛辣的
+bitten	bite的过去分词
+bitter	a. 苦的, 痛苦的, 怀恨的
+bitterly	adv. 怨恨地, 悲痛地, 残酷地
+bitterness	n. 苦味, 悲痛, 怨恨
+bittersweet	a. 又苦又甜的, 苦乐参半的
+biz	[计] biz机构
+bizarre	a. 奇异的
+black	n. 黑色, 黑颜料
+blackberry	n. 刺, 黑莓
+blackboard	n. 黑板
+blackburn	n. 布莱克本（英国地名）；布力般流浪（足球球会名称）
+blackcurrant	n. 黑醋栗
+blacken	vt. 使变黑, 诽谤
+blackened	a. （食品）涂上辣椒粉和调味品后油炸的, 熏制的
+blackmail	n. 勒索
+blackness	n. 黑, 黑色, 邪恶
+blackout	n. 灯火管制, 暂时的意识丧失, 灯火熄灭, 删除
+blackpool	n. 黑潭（英国城市名）
+blacksmith	n. 铁匠
+bladder	n. 膀胱, 囊
+blade	n. 叶片, 刀锋, 刀口, 剑
+blah	n. 废话
+blair	n. 布莱尔（男子名）
+blake	n. 布莱克（英国作家）
+blame	n. 过失, 责备
+blanch	vt. 漂白, 使变白
+blanche	n. 布兰奇（女子名）
+bland	a. 温和的, 乏味的, 冷漠的
+blank	n. 空格, 空白
+blanket	n. 毛毯, 毯子
+blankly	adv. 茫然地, 毫无表情地
+blare	n. 巨响, 吼叫声, 光泽
+blasphemy	n. 亵渎神明, 亵渎神明的言词
+blast	n. 一阵风, 爆炸, 枯萎病
+blatant	a. 喧嚣的, 吵闹的, 俗丽的, 炫耀的
+blatantly	adv. 喧闹地；公然地；看穿了地
+blaze	n. 火焰, 烈火, 光辉
+blazer	n. 燃烧体, 颜色鲜明的上装, 宣布者
+blazing	a. 炽燃的, 强烈的
+bleach	vt. 漂白
+bleachers	n. 漂白剂（bleacher的复数形式）；（美）露天看台
+bleak	a. 萧瑟的, 荒凉的, 阴冷的
+bleed	vi. 流血, 悲痛, 渗出
+bleeding	n. 出血, 流血
+bleep	n. 哔哔声
+blemish	n. 污点, 缺点
+blend	vt. 混合
+blender	n. 混合者, 混合器, 搅拌器
+bless	vt. 祝福, 祈佑, 使神圣化
+blessed	a. 神圣的, 受祝福的
+blessing	n. 祝福
+blight	n. 枯萎病
+blind	n. 蒙蔽物, 窗帘
+blindfold	n. 眼罩, 障眼物
+blinding	a. 使人眩目的, 使人失去判断力的
+blindly	adv. 轻率地, 盲目地
+blindness	n. 盲目, 失明, 愚昧
+blink	vi. 眨眼, 闪亮
+blip	n. 光点, 清脆的短音
+bliss	n. 福佑, 天赐的福
+blissful	a. 充满喜悦的
+blister	n. 水疱
+blistering	[计] 起泡, 生泡
+blithe	a. 愉快的, 高兴的
+blitz	n. 闪电战
+blizzard	n. 大风雪, 暴风雪
+bloated	a. 发胀的, 浮肿的, 傲慢的
+blob	n. 一滴, 小斑点
+bloc	n. 集团
+block	n. 街区, 木块, 石块, 块
+blockade	n. 阻塞
+blockage	n. 封锁, 妨碍
+blockbuster	n. 巨型炸弹
+blocked	a. 堵塞的；被封锁的
+blocker	[医] 阻滞物, 阻滞剂, 阻滞抗体
+blocking	[计] 组成块; 粘连
+blog	n. 博客；部落格；网络日志
+bloke	n. 小子, 家伙
+blond	a. 金发的
+blonde	a. (头发)亚麻色的, 淡色的, 白肤金发碧眼的, 白里透红…
+blood	n. 血, 血统, 流血, 气质, 生命
+bloodshed	n. 流血
+bloodstream	n. 血流
+bloody	a. 血腥的, 嗜杀的, 有血的
+bloom	n. 花, 开花, 青春, 钢块
+blossom	n. 花, 花开的状态, 兴旺期
+blot	n. 污点, 墨水渍
+blouse	n. 宽松的上衣
+blow	n. 吹, 打击, 殴打, 花开
+blower	n. 吹制工, 鼓风机, 吹风机
+bludgeon	n. 大头棒
+blue	n. 蓝色
+bluebell	n. 开蓝色铃状花的植物
+blueberry	n. 乌饭树
+blueprint	n. 蓝图, 设计图, (周详的)计划
+bluff	n. 断崖, 绝壁, 吓唬
+blunder	n. 大错, 大失策
+blunt	a. 钝的, 坦率的, 麻痹的
+bluntly	adv. 坦率地, 率直地
+blur	vt. 使模糊, 弄脏
+blurry	a. 模糊的, 不清楚的, 污脏的
+blurt	vt. 冲口说出, 脱口说出
+blush	vi. 脸红, 羞愧
+bluster	vt. 风狂吹, 咆哮, 汹涌
+bmw	abbr. 德国宝马汽车公司（Bavarian Motor W…
+boar	n. 公猪, 野猪
+board	n. 木板, 甲板, 膳食, 会议桌
+boarding	n. 木板
+boardroom	n. 会议室, 证券交换场所
+boardwalk	n. 木板路, 木板铺成的散步道
+boast	n. 吹牛
+boat	n. 船
+boating	n. 划船
+bob	vt. 剪短, 敲击
+bobbie	n. 博比（女子名, 等于Barbara, Roberta）；…
+bobby	n. 警察
+bode	v. 预示
+bodily	a. 身体的
+body	n. 身体, 人, 尸体, 主要部分, 团体
+bodyguard	n. 保镖, 护卫
+boeing	n. 波音（客机）
+bog	n. 沼泽
+bogey	n. 妖怪, 可怕的人(物)
+boggle	vi. 犹豫, 踌躇, 吃惊, 搪塞
+bogus	a. 假的, 伪造的
+bohemian	n. 波希米亚人, 波希米亚语, 放浪者
+boil	n. 煮沸, 沸腾, 疖
+boiled	a. 煮沸的, (非正式)喝醉的, 烧滚的
+boiler	n. 煮器, 汽锅, 锅炉
+boiling	a. 沸腾的, 激昂的
+boisterous	a. 猛烈的, 喧闹的, 狂暴的
+bold	a. 大胆的
+boldly	adv. 大胆地, 显眼地
+bollock	vt. 臭骂
+bolster	n. 支持, 长枕
+bolt	n. 门闩, 螺钉, 筛子, 闪电, 意外事件
+bolton	a. 可用螺栓固定的
+bomb	n. 炸弹
+bombard	vt. 炮击, 攻击, 轰击
+bombardment	n. 炮击
+bomber	n. 轰炸机, 投弹手
+bombing	n. 轰炸, 投弹
+bombshell	n. 炸弹, 突发而惊人的事物
+bonanza	n. 富矿带, 带来好运的事物, 幸运
+bond	n. 捆绑物, 结合, 债券, 契约, 粘合剂, 保证人, 键…
+bondage	n. 奴役, 束缚
+bondholder	n. 债券持有人
+bonding	n. 结合, 屏蔽接地, 搭接
+bone	n. 骨头, 骨, 骨制品
+bonfire	n. 大篝火, 营火
+bonnet	n. 软帽
+bonus	n. 奖金, 红利
+bony	a. 如骨的, 多骨的, 瘦骨嶙峋的
+boo	v. 嘘(某人), 喝倒彩
+boogie	(随着摇摆舞音乐节奏)摆动身体, [蔑]黑人
+book	n. 书, 书籍, 帐簿, 名册, 工作簿
+bookcase	n. 书架, 书柜
+bookie	n. 登记赌注者
+booking	n. 预约演出合同
+booklet	n. 小册子
+bookmaker	n. 著作家, 编辑者, 赌注登记经营人
+bookseller	n. 书商
+bookshelf	n. 书架
+bookshop	n. 书店
+bookstore	n. 书店
+boom	n. 繁荣, 隆隆声
+boomer	n. 往来无定的临时工
+booming	a. 急速发展的
+boon	n. 恩惠
+boost	n. 推进, 吹捧
+booster	n. 向前推的人, 支持者, 后援者, 升压器
+boot	n. 长靴, 踢, 解雇, 效用
+booth	n. 亭, 摊棚
+bootleg	v. 私卖(酒)
+boots	n. （英）擦靴的仆役；靴子（boot的复数）
+booty	n. 战利品, 获得之物
+booze	vi. 豪饮
+border	n. 边缘, 边境, 边界, 花坛
+borderline	n. 边界, 界线
+borders	n. 边界；边缘地区（border的复数）
+bore	n. 令人讨厌的人, 激浪, 枪膛, 孔
+bored	a. 无聊的；烦人的；无趣的
+boredom	n. 厌烦, 厌倦, 令人厌烦的事物
+boring	a. 烦人的, 无聊的, 无趣的
+boris	n. 鲍里斯（男子名）
+born	a. 天生的
+boro	[医] 硼
+borough	n. 自治的市镇, 区
+borrow	vt. 借, 借入, 借用
+borrowed	a. 借来的, 伪造的, 虚构的
+borrower	n. 借用人, 剽窃者
+borrowing	[经] 借款, 贷款
+bosnia	n. 波斯尼亚；波士尼亚
+bosom	n. 胸部, 胸, 胸怀, 内部, 中间
+boss	n. 老板, 上司, 岩瘤, 浮雕, 母牛
+boswell	n. 为好友或当代名人作传者
+botanical	a. 植物学的
+botanist	n. 植物学家
+botany	n. 植物学
+botch	v. 拙笨地修补, 糟蹋
+both	a. 两者的
+bother	vt. 烦扰, 迷惑
+bottle	n. 瓶子, 酒瓶
+bottled	a. 瓶装的
+bottom	n. 底部
+bough	n. 大树枝
+boulder	n. 大圆石
+boulevard	n. 林荫大道
+bounce	n. 跳, 跳跃, 弹力, 撞击
+bouncer	n. 巨大的东西, 巨人, 跳跃的人, 同类中最大者
+bouncing	a. 跳跃的, 巨大的, 活泼的
+bouncy	a. 快活的, 精神饱满的, 有弹性的, 自大的
+bound	n. 跃, 回跳, 范围, 边界
+boundary	n. 边界, 分界线
+bounty	n. 慷慨, 宽大, 礼物
+bouquet	n. 花束
+bourgeois	n. 中产阶级分子, 商人, 资产阶级
+bourgeoisie	n. 中产阶级, 资产阶级
+bout	n. 一回, 回合, 较量
+boutique	n. 专卖流行衣服的小商店
+bow	n. 弓, 眼睛框
+bowel	n. 肠, 内脏, 内部
+bower	n. 凉亭, 树阴处
+bowl	n. 碗, 木球, 大酒杯
+bowler	n. 玩滚球的人, 玩球戏的人, 投球手
+bowling	n. 保龄球戏
+box	n. 盒子, 箱, 方框, 一巴掌
+boxer	n. 拳师
+boxing	n. 拳击
+boy	n. 男孩
+boycott	n. 联合抵制
+boyd	n. 博伊德（姓氏）
+boyfriend	n. 男朋友
+boyhood	n. 少年时代
+boyish	a. 男孩的, 像男孩的
+boyle	n. 波义耳（17世纪英国物理学家、化学家）
+bp	[化] 碱基对
+bra	n. 奶罩
+brace	n. 支柱, 曲柄, 支撑, 一对
+bracelet	n. 手镯
+bracken	n. 欧洲蕨
+bracket	n. 支架, 括弧, 托架
+bradford	n. 布拉德福德（英格兰北部城市）
+bradley	n. 布兰得利（男子名）
+brag	n. 吹牛
+braid	n. 辫子, 穗带
+braille	n. 布莱叶点字法(盲人用点字法)
+brain	n. 脑
+brainchild	n. 脑力劳动的产物
+brake	n. 刹车, 阻碍, 丛林
+bran	n. 糠, 麸
+branch	n. 树枝, 支店, 支流, 分部
+brand	n. 商标, 牌子, 烙印
+brand-new	a. 崭新的
+brandish	vt. 挥, 挥舞
+brandy	n. 白兰地酒
+brash	a. 性急的, 仓促的, 无礼的, 傲慢的
+brass	n. 黄铜, 黄铜制品
+brasserie	n. 啤酒店
+brat	n. 乳臭未干的小孩, 小孩
+bravado	n. 虚张声势
+brave	a. 勇敢的, 美好的, 华丽的
+bravely	adv. 勇敢地
+bravery	n. 勇敢
+brawl	n. 争吵
+brazen	a. 黄铜制的, 厚颜无耻的
+breach	n. 裂口, 违背, 破坏, 违反, 突破, 破裂
+bread	n. 面包, 生计, 食物
+breadcrumb	n. 面包屑
+breadth	n. 宽度
+break	n. 休息, 中断, 破裂处, 绝交, 破晓, 突变
+break-in	n. 闯入, 突破
+break-up	[化] 崩裂; 分散; 解散; 消散
+breakaway	n. 脱离, (美)(非正式)一碰就散开/脱落的, 分裂
+breakdown	n. 崩溃, 故障
+breaker	n. 断路器
+breakfast	n. 早餐
+breaking	[计] 断开, 停止, 设断点
+breakthrough	n. 突破
+breakup	n. 分裂, 崩溃, 解散, 解体
+bream	n. 欧鳊属淡水鱼, 鲷科海鱼
+breast	n. 胸部, 乳房, 胸怀
+breastfeed	vt.& vi. 用母乳喂养, 哺乳
+breath	n. 呼吸, 气息, 瞬间
+breathe	vi. 呼吸, 生存, 低语
+breathing	n. 呼吸, 瞬间, 微风
+breathless	a. 喘不过气来的, 屏气的, 气喘吁吁的, 无风的, 死的
+breathtaking	a. 惊人的, 惊险的
+breed	n. 种类, 品种
+breeder	n. 饲养员, 养育员, 起因, 起源者
+breeding	n. 教养, 生育, 饲养
+breeze	n. 微风, 煤屑, 轻而易举的事
+breezy	a. 有微风的, 通风好的, 活泼的
+brenda	n. 布伦达（女子名）
+brethren	n. 弟兄们, 教友们
+brett	n. 布雷特（男子名）
+brew	n. 酿造酒, 酝酿
+brewer	n. (啤酒)制造者, 泡制饮料的器皿
+brewery	n. 啤酒厂, 酿酒厂
+brewing	n. 酿造, 一次酿造的量
+brian	n. 布莱恩（男子名）
+bribe	n. 贿赂
+bribery	n. 贿赂行为, 行贿, 受贿
+brick	n. 砖块, 积木
+brickwork	n. 砖建筑物, 砌砖
+bridal	a. 新娘的, 婚礼的
+bride	n. 新娘
+bridesmaid	n. 女傧相
+bridge	n. 桥, 舰桥, 桥梁, 桥牌
+bridget	n. 布丽奇特（女子名）；圣布里奇特（瑞典修女, 布里奇特勋章…
+bridle	n. 马勒, 约束
+brief	n. 摘要, 简报
+briefcase	n. 公事包
+briefing	n. 简报
+briefly	adv. 简短地, 扼要地, 简明地, 简单地
+brig	n. 禁闭室, 警卫室, 监狱
+brigade	n. 旅, 队
+brigadier	n. 陆军准将, 准将
+bright	a. 明亮的, 聪明的, 鲜明的, 欢快的
+brighten	vi. 变亮, 活跃
+brightly	adv. 生辉地, 明亮地, 鲜明地
+brightness	n. 光亮, 明亮, 聪明
+brighton	n. 布赖顿（英国南部城市）
+brill	n. 一种可食用的欧洲比目鱼；鲽类鱼
+brilliance	n. 卓越, 光辉
+brilliant	a. 光辉的, 灿烂的, 有才气的
+brilliantly	adv. 辉煌地, 光亮地, 灿烂地
+brim	n. 边, 边缘, (河)边
+bring	vt. 带来, 产生, 促使, 提出
+brink	n. 边缘, 陡岸
+brisk	a. 强烈的, 寒冷而干燥的, 活泼的
+briskly	adv. 活泼地, 精神勃勃地
+bristle	n. 刚毛, 猪鬃
+brit	n. 小海生动物, 小鲱鱼
+brittany	n. 布列塔尼（法国西北部一地区）
+brittle	a. 易碎的, 脆弱的, 易坏的
+broach	n. 烧肉叉, 凿子, 钻头
+broad	a. 宽广的, 辽阔的, 广大的, 显著的
+broadband	[计] 宽带
+broadcast	n. 广播, 传播
+broadcaster	n. 播送者, 广播装置, 播种机
+broadcasting	n. 广播
+broaden	vi. 变宽, 扩大
+broadly	adv. 宽广地, 明白地, 无礼貌地
+broadway	n. 百老汇大街
+broccoli	n. 花椰菜
+brochure	n. 小册子, 小册
+broil	vi. 烤, 争吵, 激动
+broke	a. 一文不名的
+broken	a. 坏掉的, 打破的, 断掉的
+broken-down	a. 衰弱的, 出故障的
+broker	n. 掮客, 经纪人
+brokerage	n. 经纪人, 回扣, 佣金, 中间人业务
+bronze	n. 青铜, 铜像
+brooch	n. 胸针, 领针
+brood	n. 一窝, 一伙
+brooding	a. 沉思的；徘徊不去的
+brook	n. 小溪
+brooke	n. 布鲁克（女子名）
+brooks	n. 布鲁克斯（姓氏）
+broom	n. 扫帚, 金雀花
+broth	n. 原汁清汤, 肉汤
+brothel	n. 妓院
+brother	n. 兄弟
+brotherhood	n. 手足情谊, 兄弟关系
+brow	n. 眉毛, 额
+brown	n. 褐色
+browne	n. 布朗（姓氏）；布朗恩（英国国防大臣）
+brownie	n. 界仁巧克力饼
+browny	a. 带褐色的
+browse	v. 浏览, 吃草
+browser	n. 吃嫩叶的动物, 浏览书本的人
+bruise	n. 青肿, 挫伤, 擦伤
+bruised	a. [医]青肿的；瘀紫的
+bruising	[化] 硬伤
+brunch	n. 早午餐
+bruno	n. 布鲁诺（男子名）
+brunt	n. 主要冲力, 冲击
+brush	n. 刷子, 毛笔, 争吵
+brutal	a. 残忍的, 野蛮的, 不讲理的
+brutality	n. 残忍, 无慈悲, 野蛮的行为
+brutally	adv. 残忍地, 蛮横地
+brute	n. 畜生, 残忍或好色之人
+bryan	n. 布赖恩（男子名）
+bryony	n. 泻根属植物
+bsl	abbr. baseline 基线; 基准线; billet …
+bt	abbr. 英国电信（British Telecom）
+bubble	n. 泡沫
+bubbly	a. 多泡的, 起泡的
+buck	n. 元, 雄鹿, 纨绔子弟, 鞍马, 培克(赌博时的庄家标志…
+bucket	n. 桶
+buckle	n. 皮带扣, 扣子
+bud	n. 芽, 花蕾
+budding	a. 萌芽的, 发育期的, 初露头角的
+buddy	n. 好朋友, 伙伴
+budge	vi. 微微移动
+budgerigar	n. 虎皮鹦鹉
+budget	n. 预算
+budgetary	a. 预算的
+budgeting	[计] 预定, 预算
+buff	n. 暗黄色, 暗黄色皮革, 人的皮肤
+buffalo	n. 水牛
+buffer	n. 缓冲器, 缓冲区
+buffet	n. 自助餐, 小卖部, 碗橱, 殴打, 冲击
+bug	n. 错误, 虫, 病菌, 缺陷, 窃听器, 癖好, 防盗报警…
+bugger	n. 老兄, 家伙, 困扰, 烦恼, 鸡奸者
+buggy	a. 多虫的
+build	v. 建立, 建筑
+build-up	a. 内建的
+builder	n. 建立者
+building	n. 建筑物, 建筑
+buildup	n. 发展, 集结, 增强
+built	build的过去式和过去分词
+built-in	a. 内在的, 固定的, 嵌入的
+bulb	n. 球茎, 电灯泡
+bulgarian	n. 保加利亚人；保加利亚语
+bulge	n. 胀, 膨胀
+bulimia	n. 食欲过盛
+bulk	n. 大小, 体积, 大块, 大多数
+bulkhead	n. 隔壁, 防水壁
+bulky	a. 庞大的
+bull	n. 公牛
+bulldozer	n. 推土机
+bullet	n. 子弹
+bulletin	n. 公告, 布告, 公报
+bulletproof	a. 防弹的
+bullish	a. 似公牛的, 看涨的, 上扬的
+bullpen	n. <美>牛栏,<口>大房间(尤指候审犯人用的),[棒球]候…
+bullshit	n. 胡说
+bully	n. 欺凌弱小者, 土霸
+bullying	v. 恐吓, 威逼( bully的现在分词 ); 豪; 跋扈
+bum	n. 游荡者, 懒鬼, 闹饮
+bump	n. 撞击, 肿块
+bumper	n. 缓冲器, 满杯
+bumpy	a. 颠簸的, 崎岖不平的
+bun	n. 小面包
+bunch	n. 串, 束
+bundle	n. 捆, 束
+bungalow	n. 平房
+bungle	v. 拙劣地工作, 粗制滥造, 把...搞糟
+bunk	n. 铺位, 废话, 逃走
+bunker	n. 煤仓, 沙坑, 暗堡
+bunny	n. 兔子
+buoy	n. 浮标, 航标, 救生圈
+buoyant	a. 有浮力的, 心情愉快的
+burden	n. 负担, 重载, 担子, 责任
+bureau	n. 局, 办公处
+bureaucracy	n. 官僚, 官吏
+bureaucrat	n. 官僚作风的人, 官僚, 官僚主义者
+bureaucratic	a. 官僚的
+burgeon	n. 芽, 嫩枝
+burgeoning	[计] 急速增长的
+burger	n. 汉堡包（等于hamburger）
+burgess	n. (自治市的)市民, 自由民
+burglar	n. 窃贼
+burglary	n. 夜盗行为, 盗窃, 盗窃行为
+burial	n. 埋葬, 葬礼
+buried	a. 埋葬的；[地]埋藏的
+burke	vt. 秘密地除去, 秘密地消灭, 压制
+burly	a. 结实的, 粗壮的, 率直的
+burn	vt. 烧, 烧毁, 烧伤
+burned	burn的过去式和过去分词
+burner	n. 火炉, 烧火的人
+burning	a. 燃烧的, 象燃烧一样的
+burnout	n. 烧尽, 烧坏, 熄火
+burns	n. 络腮胡子
+burnt	burn的过去式和过去分词
+burnt-out	a. 竭尽的; 烧坏的; 疲倦不堪的; 烂花
+burrow	n. 洞穴, 藏身处
+burst	n. 破裂, 突发, 爆发
+bursting	a. 充满的；渴望的
+burton	n. 复滑车
+bury	vt. 埋葬, 埋藏
+bus	n. 公共汽车
+bush	n. 矮树丛
+bushel	n. 蒲式耳(容量单位)
+bushy	a. 灌木一样的, 灌木茂密的, 浓密的
+busily	adv. 忙碌地
+business	n. 生意, 事情, 业务, 商业, 商行, 职责
+businesslike	a. 有条理的, 有效率的
+businessman	n. 商人, 实业家, 工商业家
+businesswoman	n. 商人, 办理实务的人, 经商者
+bust	n. 半身像, 胸部, 失败, 殴打
+bustle	n. 喧闹, 裙撑
+bustling	a. 熙熙攘攘的, 忙乱的
+busy	a. 忙碌的, 热闹的, 没空的
+but	prep. 除了
+butch	n. [俚]充当男性角色的女同性恋者；粗鲁的男人或男孩
+butcher	n. 屠夫, 肉商, 小贩
+butchers	n. 屠夫( butcher的名词复数 ); 肉商; 杀人狂;…
+butler	n. 男管家, 司膳总管
+butt	n. 粗大的一头, 烟头, 靶, 笑柄
+butter	n. 奶油, 黄油
+butterfly	n. 蝴蝶
+buttermilk	n. 脱脂乳, 酪乳
+buttock	n. 半边臀部, 屁股, 船尾突出部
+buttocks	n. 臀部
+button	n. 钮扣, 按钮
+buttress	n. 拱壁, 扶壁, 支持物
+buy	vt. 买, 获得
+buyer	n. 买主, 买方
+buying	[经] 买气; 买进
+buyout	n. 全部买下; 买下（公司或产业）
+buz	abbr. buzzer 蜂音器, 蜂鸣器
+buzz	n. 嗡嗡声, 流言
+buzzer	n. 嗡嗡作声的东西, 蜂音器
+by	prep. 被, 经, 由, 在...之旁
+by-election	n. 递补选举
+by-product	n. 副产品, 额外收获, 意外收获
+bye	interj. 再会, 回头见
+bygone	n. 过去的事, 往事
+bypass	n. 旁路
+byron	n. 拜伦（男子名）
+bystander	n. 旁观者, 目击者
+byte	n. 字节, 位组

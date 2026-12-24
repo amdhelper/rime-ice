@@ -1,0 +1,792 @@
+# ECDICT (MIT) 常用词 英→中释义 — lua/cand_hint_filter.lua
+fable	n. 寓言, 神话, 谎言
+fabled	a. 寓言(或传说、神话)中的, 虚构的
+fabric	n. 织物, 布, 结构, 构造, 建筑物
+fabricate	vt. 制造, 建造, 装配, 伪造
+fabrication	n. 制造, 建造, 虚构的谎言
+fabulous	a. 传说的, 寓言般的, 难以置信的
+facade	n. 建筑物的正面, 外观, 表面
+face	n. 脸, 面容, 正面, 外观
+faceless	a. 无面的, 无个性的, 匿名的, 无名的
+facet	n. (多面体的)面, 方面, 琢面
+facial	n. 美颜, 脸部按摩
+facilitate	vt. 使容易, 促进, 帮助
+facilitator	n. 服务商；促进者
+facility	n. 容易, 灵巧, 设备
+facsimile	n. 摹(真)本, 传真
+fact	n. 事实, 真实性, 真相, 细节, 论据
+fact-finding	n. 实情调查, 调解
+faction	n. 小派系, 内讧
+factor	n. 因素, 因数, 系数, 基因, 代理人
+factory	n. 工厂, 产生地, 代理店
+factual	a. 事实的, 实际的
+faculty	n. 才能, 能力, 全体教员, (大学的)系
+fad	n. 时尚
+fade	vi. 褪色, 消失, 凋谢
+faded	a. 已褪色的, 已凋谢的
+fading	[计] 衰落
+faecal	a. 排泄物的, 渣滓的
+faeces	n. 粪便
+fag	n. 吃力的工作, 苦工
+fail	vi. 失败, 缺乏, 中断, 衰退, 失灵
+failed	a. 已失败的
+failing	n. 失败, 缺点
+failure	n. 失败, 失败者, 不足, 缺乏, 破产
+faint	n. 昏厥, 昏倒
+faintly	adv. 微弱地, 模糊地, 朦胧地
+fair	n. 展览会, 市集, 美好的事物
+fairground	n. 举行赛会的场所, 露天市场
+fairly	adv. 美观地, 公平地, 相当地, 清楚地
+fairness	n. 晴朗, 光明正大, 美丽
+fairway	n. 航路
+fairy	n. 仙女, 精灵
+faith	n. 信心, 信任, 忠实, 保证
+faithful	a. 忠实的, 详确的, 可靠的
+faithfully	adv. 忠实地, 诚心诚意地, 深信着地
+fake	n. 假货, 欺骗, 诡计
+falcon	n. 隼, 猎鹰
+fall	n. 落下, 瀑布, 采伐量, 下降, 落差, 降低, 堕落,…
+fallacy	n. 错误的观念(或信念), 谬见, 谬论
+fallen	a. 堕落的, 落下来的, 陷落的
+falling	a. 落下的, 坠落的, 下降的
+fallout	n. 原子尘的降下, 辐射性微尘, 原子尘, 附带结果
+false	a. 错误的, 虚伪的, 假的, 不老实的
+falsely	adv. 虚伪地, 错误地, 不实地
+falsify	vt. 伪造, 歪曲
+falter	vt. 支吾地说
+fame	n. 名望, 名声, 传说
+famed	a. 著名的, 闻名的
+familial	a. 家族的, 家庭的
+familiar	a. 熟悉的, 常见的, 亲密的
+familiarity	n. 熟悉, 精通, 亲密
+family	n. 家庭, 家人, 族
+famine	n. 饥荒, 缺乏, 饥饿
+famous	a. 出名的, 极好的
+famously	adv. 极好地, 非常令人满意地
+fan	n. 风扇, 迷, 狂热者, 爱好者
+fanatic	n. 狂热者, 盲信
+fanatical	a. 狂热的, 盲信的
+fancier	n. 空想家, 育种者, 爱好者
+fanciful	a. 奇怪的, 稀奇的, 想像的
+fancy	n. 想象力, 幻想, 喜好
+fanfare	n. 喇叭边(或号角)嘹亮吹奏声, 吹牛
+fang	n. 尖牙, 犬牙
+fantasize	vt.vi. 想象, 出现幻想, 产生幻想, 使幻想化, 幻想
+fantastic	a. 奇妙的, 稀奇的, 空想的
+fantasy	n. 幻想, 想象的产物
+fanzine	n. 爱好者杂志(尤指科学幻想小说迷出版的或为他们出版的杂志)
+far	a. 远的, 久远的, 遥远的
+far-reaching	a. 深远的, 广泛的, 伸至远处的
+faraway	a. 遥远的, 恍惚的, 出神的
+farce	n. 闹剧, 滑稽剧, 胡闹
+fare	n. 费用, 旅客, 食物
+farewell	n. 辞别, 再见, 再会
+farm	n. 农场, 农田
+farmer	n. 农夫, 农场主
+farmhouse	n. 农舍
+farming	n. 农业, 耕作
+farmland	n. 农田
+fart	n. 屁
+farther	a. 更远的, 进一步的
+fascinate	vt. 令人入神, 使着迷
+fascinating	a. 迷人的, 吸引人的, 使人神魂颠倒的
+fascination	n. 令人着迷的事物, 入迷, 魅力
+fascism	n. 法西斯主义, 极端国家主义
+fascist	n. 法西斯主义者, 法西斯党员
+fashion	n. 流行, 风尚, 时样
+fashionable	a. 时髦的, 上流社会的, 流行的
+fast	a. 快速的, 紧的
+fastball	n. [棒](投手投出的)快球
+fasten	vt. 拴紧, 使固定, 系, 集中于, 强加于
+faster	[计] 加快
+fastest	a. 最快速的（far 的最高级）
+fastidious	a. 难取悦的, 挑剔的, 苛求的
+fat	n. 脂肪, 脂油, 肥肉
+fatal	a. 致命的, 重大的, 命运注定的, 粗心的, 不幸的
+fatality	n. 不幸, 厄运, 致命性, 死亡者, 厄运, 天命
+fatally	adv. 致命地, 不幸地, 宿命地
+fate	n. 命运, 运气
+fated	a. 宿命的, 命中注定的, 受命运支配的
+fateful	a. 宿命的, 重大的, 决定性的
+father	n. 父亲, 祖先, 长辈, 神父, 创始者
+father-in-law	n. 公公, 岳父
+fatherhood	n. 父亲的身分, 父性, 父权, 父道
+fatherland	n. 祖国
+fathom	n. 英寻(长度单位,合6英尺)
+fatigue	n. 疲乏, 疲劳
+fatty	a. 肥胖的, 脂肪的, 含脂肪的
+faucet	n. 龙头, 开关, 旋塞
+fault	n. 过错, 故障, 毛病
+faultless	a. 完美的, 无缺点的
+faulty	a. 有过失的, 有缺点的, 不完美的, 应受责备的
+fauna	n. 动物群
+favor	n. 好意, 喜爱
+favorable	a. 有利的, 赞许的, 良好的
+favorably	adv. 顺利地, 亲切地, 好意地
+favored	a. 有利的, 受惠的, 幸运的
+favorite	n. 喜欢的事物, 幸运儿
+favour	n. 好感, 偏爱, 喜爱, 相信, 庇护, 赞同, 支持, …
+favourable	a. 有用的, 良好的, 赞成的, 顺利的
+favourably	adv. 顺利地；有利地；好意地（等于favorably）
+favoured	a. 受到优待的, 优惠的, 受优惠的, 有天赋的
+favourite	n. 喜欢的事物
+fawn	n. 小鹿
+faye	n. 法耶（女子名、姓氏）
+fear	n. 恐怖, 害怕, 担心
+fearful	a. 可怕的, 恐怕的, 担心的
+fearless	a. 大胆的, 勇敢的, 无畏的
+fearsome	a. 吓人的, 可怕的, 害怕的
+feasibility	n. 可行性, 可能性
+feasible	a. 能实行的, 可行的, 适宜的
+feast	n. 宴会, 酒席, 享受, 节日
+feat	n. 壮举, 功绩, 技艺表演
+feather	n. 羽毛
+feathered	a. 有羽毛的, 羽状的, 用羽毛覆盖的
+featherweight	n. 非常轻的人或物, 不重要的人, 轻量级选手
+feature	n. 面孔的一部分(如眼、口等), 特征, 容貌, 特色, 特写
+featured	a. 面貌秀丽的, 被作为特色的
+feb	abbr. 二月（February）
+fed	feed的过去式和过去分词
+federal	a. 联邦的, 联合的, 同盟的
+federalism	n. 联邦制, 联邦主义
+federalist	n. 联邦制拥护者
+federally	adv. 同盟地, 联邦地, 联邦政府地
+federation	n. 联邦, 联合, 联盟
+fee	n. 费用, 小费, 封地, 所有权
+feeble	a. 微弱的, 衰弱的, 无效的
+feed	n. 饲料, 一餐, 饲养
+feedback	n. 反馈, 反应
+feeder	n. 饲养者, 供给者, 奶瓶
+feeding	n. 饲养, 进料, 加料
+feel	vt. 感觉, 觉得, 触摸, 以为
+feeling	n. 摸, 触觉, 知觉, 感觉, 情绪, 同情
+feign	vt. 假装, 装作
+feisty	a. 激动的, 活跃的, 好争吵的, 坐立不安的
+felicity	n. 快乐, 幸福, 幸运
+felix	n. 菲力克斯（男子名）；费力克斯制导炸弹
+fell	vt. 击倒
+fella	n. 小伙子；[俚]伙伴, 伙计
+fellow	n. 男人, 朋友, 同事
+fellowship	n. 伙伴关系, 共同参与, 团体, 奖学金, 友谊
+felon	n. 重罪犯, 恶棍, 瘭疽
+felony	n. 重罪
+felt	n. 毛毯, 毡
+female	n. 女性, 女人, 雌性动物
+feminine	a. 女性的, 阴性的, 柔弱的
+femininity	n. 妇女特质, 温柔, 柔弱性
+feminism	n. 女权主义, 男女平等主义
+feminist	n. 男女平等主义者
+fen	n. 沼泽, 沼池
+fence	n. 围墙, 栅栏, 买卖赃物的人, 剑术
+fencing	n. 围墙, 剑术
+fend	vt. 击退, 保护, 供养
+fender	n. 防卫物, 挡泥板
+fennel	n. 茴香
+ferment	n. 酵素, 发酵, 动乱
+fern	n. 蕨类植物
+ferocious	a. 残忍的, 凶猛的, 可怕的
+ferocity	n. 凶猛, 残忍, 狂暴的行为
+ferret	n. 白鼬, 雪貂, 侦探
+ferry	n. 渡船, 渡口
+fertile	a. 可繁殖的, 肥沃的, 生产多的
+fertiliser	[化] 肥料
+fertility	n. 肥沃, 丰饶, 生产力
+fertilization	n. 使肥沃, 土地肥沃法, 施肥
+fertilize	vt. 施肥, 使丰饶, 使受精
+fertilizer	n. 肥料, 促进发展者, 受精媒介物
+fervent	a. 热的, 炎热的, 热心的
+fervor	n. 热情, 热心, 炽热
+fervour	n. 炽热, 热诚, 热情, 热烈
+fester	vi. 溃烂, 生脓
+festival	a. 节日的, 喜庆的, 快乐的
+festive	a. 庆祝的, 喜庆的, 欢乐的
+festivity	n. 节日, 喜庆日, 欢宴, 欢庆
+festoon	n. 花彩
+fetal	a. 胎儿的, 胎的
+fetch	n. 取得, 拿, 诡计, 魂
+fete	n. 庆祝, 祭祀, 节日
+fetish	n. 物神, 偶像, 迷信
+fetus	n. 胎儿
+feud	n. 不和, 封地, 争执
+feudal	a. 封建制度的, 封地的, 领地的
+fever	n. 发烧, 发热, 热病
+feverish	a. 发热的, 极度兴奋的, 不安的
+few	a. 很少的, 不多的, 少数的
+fewer	a. 较少的
+fiance	n. 未婚夫
+fiancee	n. 未婚妻
+fiasco	n. 惨败, 大失败
+fiat	n. 命令, 严命, 许可
+fiber	n. 纤维, 构造, 纤维制品
+fiberglass	n. 玻璃纤维, 玻璃丝
+fibre	n. 纤维, 构造, 纤维制品
+fibrosis	n. 纤维变性, 纤维化
+fickle	a. 变幻无常的, 浮燥的, 薄情的
+fiction	n. 小说, 虚构故事
+fictional	a. 虚构的, 编造的, 小说式的
+fictitious	a. 假想的, 编造的, 虚伪的
+fiddle	n. 小提琴, 提琴类乐器
+fidelity	n. 忠实, 诚实, 忠诚, 保真度
+fidget	vi. 坐卧不安, 摆弄
+fiduciary	a. 基于信用的, 信托的, 受信托的
+field	n. 领域, 田地, 场地, 战场, 场, 域
+fielder	n. 外场员, 守队队员
+fielding	n. 守备
+fieldwork	n. 野战工事, 野外工作
+fierce	a. 凶猛的, 猛烈的, 热烈的, 暴躁的
+fiercely	adv. 猛烈地, 厉害地
+fiery	a. 炽热的, 热烈的, 暴躁的
+fife	n. 横笛, 吹横笛
+fifteen	num. 十五, 十五个
+fifteenth	num. 第十五, 十五分之一
+fifth	num. 第五, 五分之一
+fiftieth	num. 第五十, 五十分之一
+fifty	num. 五十, 五十个
+fig	n. 无花果, 无价值的东西, 少许, 服装
+fight	n. 打架, 争吵, 斗志
+fighter	n. 斗士, 战士, 好战者, 战斗机
+fighting	a. 战斗的, 容易引起争斗的, 适于格斗的, 好斗的, 好战…
+figurative	a. 比喻的, 象征的, 修饰丰富的
+figure	n. 数字, 价格, 图形, 形状
+figurehead	n. 装饰船头的人像, 傀儡领袖
+figurine	n. 小雕像
+filament	n. 细丝, 细线, 灯丝, 单纤维
+file	n. 档案, 公文箱, 文件夹, 文件, 卷宗, 锉刀
+filename	n. 文件名
+filibuster	n. 阻挠议事的活动, 掠夺兵, 暴兵, 海盗
+filing	n. 锉, 琢磨, 锉屑
+fill	vt. 装满, 填充, 弥漫, 供给, 满足, 供应
+filler	n. 装填者, 补白, 装填物
+fillet	n. 头带, 带子
+filling	n. 充填物, 填料
+film	n. 软片, 薄膜, 胶卷, 电影
+film-maker	n. 电影摄制者
+filmmaker	n. 电影制作人
+filter	n. 滤波器, 过滤器, 滤光器, 过滤嘴, 去尘器
+filth	n. 污秽, 不洁, 猥亵
+filthy	a. 污秽的, 丑恶的
+filtration	n. 过滤
+fin	n. 鳍, 鱼翅, 鳍状物, 五元纸币
+final	n. 期末考试, 结局, 决赛
+finale	n. 结局, 最后乐章, 终曲
+finalise	vt. 把(计划)最后定下来, 定稿
+finalist	n. 决赛选手, 决赛队
+finalize	vt. 使结束, 定稿
+finally	adv. 最后, 终于
+finance	n. 财政, 财务
+financial	a. 财政的, 金融的
+financially	adv. 金融上；财政上
+financier	n. 财政家, 金融家
+financing	n. 融资, 理财, 筹集的资金
+finch	n. 雀科鸣鸟
+find	vt. 发现, 感到, 找到, 认为, 得到
+finder	a. 发现者, 寻星镜
+finding	n. 发现, 发现物, 决定, 裁决
+fine	n. 罚款, 罚金, 晴天, 精细
+finely	adv. 雅致地, 仔细地, 敏锐地, 微细地
+fines	n. 细骨料；粉末；罚款（fine的复数）
+finesse	n. 策略, 手段, (桥牌中的)飞牌
+finger	n. 手指, 指状物, (手套的)手指部分, 指针
+fingernail	n. 手指甲
+fingerprint	n. 指纹
+fingertip	n. 指尖, 指套
+finish	n. 完成, 结束, 末道漆, 磨光, 完美
+finished	a. 完成的, 完结的, 精巧的, 完美的
+finishing	a. 最后的, 终点的
+finite	a. 有限的, 有穷的, 限定的
+fir	n. 枞树, 杉木
+fire	n. 火, 炉火, 电炉, 火灾, 闪光体, 炮火, 热情
+firearm	n. 火器, 枪炮
+fireball	n. 火球, 大流星
+firefighter	n. <美>消防队员
+fireman	n. 救火队员, 消防队员
+fireplace	n. 壁炉
+firepower	n. 火力
+firewood	n. 木柴
+firework	n. 烟火具, 烟火, 烟火信号弹, 焰火, 激情的表现
+fireworks	n. 烟火, 激烈争论
+firing	n. 烧毁, 焚烧, 加热, 添煤
+firm	n. 公司, 商号
+firmly	adv. 坚固, 坚定, 断然
+firmness	n. 坚固, 坚牢, 坚定
+first	adv. 首先, 第一, 优先
+first-class	a. 最好的, 第一流的, 优秀的
+first-rate	a. 第一流的, 最上等的, 非常好的
+firsthand	a. 直接的, 直接得来的, 直接采购的
+firstly	adv. 第一, 首先
+firth	n. 峡湾, 河口
+fiscal	a. 财政的, 国库的
+fish	n. 鱼, 鱼肉, 鱼类, 接合板
+fisher	n. 渔夫, 食鱼动物, 渔船
+fisherman	n. 渔夫, 钓鱼者, 渔船
+fishery	n. 渔业
+fishing	n. 钓鱼, 鱼业
+fist	n. 拳头, 手
+fit	n. 适宜, 合身, 发作, 痉挛
+fitness	n. 适合, 合宜, 合理, 恰当, 健康
+fitted	a. [表]配备的, 放在合适地位的
+fitter	n. 裁剪和试样的服装工人/裁缝, 装配工, 钳工
+fitting	a. 适宜的
+fitzalan	[人名] 菲茨阿伦
+fitzgerald	n. 菲茨杰拉德（姓氏）；菲茨杰拉德（英国诗人、翻译家, 爱德…
+five	num. 五, 五个
+fiver	n. (英)(非正式)五镑, 票面为五镑的钞票, (美)(非正…
+fix	vt. 使固定, 修理, 准备, 安装, 凝视, 牢记, 确定…
+fixation	n. 定置, 固定, 定色
+fixed	a. 固定的, 不变的
+fixing	n. 固定, 稳固, 设备, 调料
+fixture	n. 固定(状态), 固定物, 设备
+fizz	vi. 嘶嘶响, 显示兴奋
+flag	n. 标志, 旗标, 旗子, 信号旗, 菖蒲
+flagrant	a. 极端明显的, 不能容忍的, 恶名昭著的
+flagship	n. 旗舰
+flail	n. 连枷
+flair	n. 鉴别力, 才能, 天资, 资质, 眼光
+flak	n. 高射炮, 对空炮火, 广告, 宣传
+flake	n. 小薄片, 扁薄的一层, 火星, 晒鱼架子
+flamboyant	a. 火焰似的, 辉耀的, 华丽的
+flame	n. 火焰, 火舌, 热情, 光辉
+flamenco	n. 弗拉曼柯舞, 弗拉曼柯舞曲
+flaming	a. 燃烧的, 热烈的, 色彩鲜明的
+flanders	n. 佛兰德斯（中世纪欧洲一伯爵领地, 包括现比利时 的以及法…
+flank	n. 侧面, 侧腹, 胁, 腰窝肉
+flannel	n. 法兰绒, 法兰绒衣服
+flap	n. 飘, 摆动, 拍打, 拍打声, 片状垂悬物
+flare	n. 闪光, 闪耀
+flare-up	n. 光等的骤发, 骤燃, (怒气、不满等)突然发作
+flash	n. 闪光, 闪现, 一瞬间
+flashback	n. 倒叙, 火舌回闪
+flashing	n. 闪光, 遮雨板, 防水板
+flashlight	n. 手电筒, 闪光信号灯
+flashy	a. 闪光的, 一瞬间的, 浮华的
+flask	n. 细颈瓶, 烧瓶, 小水瓶
+flat	a. 平坦的, 单调的, 无力的, 浅的, 萧条的, 干脆的,…
+flatly	adv. 枯燥无味地, 完全地, 直截了当地, 毅然地, 断然地
+flatten	vi. 使...不活跃, 变平
+flattened	a. [医]（水）平扁的, 弄平的
+flatter	vt. 奉承, 阿谀, 使高兴
+flattered	a. 高兴的, 感到荣幸的；过分夸赞
+flattering	a. 谄媚的, 讨人欢喜的
+flaunt	n. 炫耀, 飘扬
+flavor	n. 滋味, 调味品
+flavorful	a. 充满...味道的, 可口的
+flavour	n. 味, 调味香料, 滋味, 香味, 气味, 风味, 情味,…
+flaw	n. 缺点, 裂纹, 瑕疵, 一阵狂风
+flawed	a. 有缺陷的；有裂纹的；有瑕疵的
+flawless	a. 无瑕疵的, 无缺点的
+flea	n. 跳蚤
+fleck	n. 斑点, 雀斑, 斑纹
+fledgling	n. 羽毛初长的雏鸟, 刚会飞的幼鸟, 无经验的人
+flee	vt. 逃避, 逃跑, 逃走
+fleece	n. 羊毛, 羊毛制的覆盖物
+fleet	n. 舰队, 港湾, 小河
+fleeting	a. 疾驰的, 短暂的, 飞逝的
+flemish	a. 佛兰德人的；佛兰德的
+flesh	n. 肉, 肉体, 肉欲, 人性, 亲属, 人类, 众生, 人体
+fleshy	a. 肉的, 肉体的
+fletcher	n. 弗莱彻（姓氏, 男子名）；弗莱彻（John, 1579-…
+flex	vt. 弯曲, 伸缩, 折曲
+flexibility	n. 弹性, 适应性
+flexible	a. 易曲的, 灵活的, 柔顺的, 能变形的, 可通融的
+flick	n. 快速的轻打, 轻打声, 弹开
+flicker	n. 闪烁, 闪光, 颤动
+flickering	a. 闪烁的, 摇曳的, 微弱的
+flier	n. 飞行者, 快船, 快车
+flight	n. 飞行, 射程, 逃走, 飞跃, 飞机航程, 班机, 迁徙…
+flimsy	a. 易坏的, 脆弱的, 浅薄的
+flinch	vi. 畏缩, 退缩, 畏首畏尾
+fling	n. 投掷, 急冲, 嘲弄
+flint	n. 打火石, 燧石, 极硬的东西
+flip	vt. 掷, 弹, 轻击, 空翻
+flipping	adj .讨厌之极的
+flirt	n. 卖弄风骚的人, 急动, 急扔
+flit	n. 掠过, 迁徙
+float	n. 漂流物, 浮舟, 漂浮, 浮萍, 彩车
+floating	a. 漂浮的, 浮动的, 移动的
+flock	n. 兽群, 鸟群, 一群人, 大量, 棉束
+flog	vt. 鞭打, 鞭策, 严厉的批评, 迫使
+flood	n. 洪水, 大量之水, 涨潮
+flooding	n. 充溢, 泛滥, 血崩
+floodlight	n. 照明灯, 泛光
+floor	n. 地板, 楼层, 底部, 底价
+floorboard	n. 一块地板, 汽车底部板
+flooring	n. 地板, 地板材料, 铺地板
+flop	n. 砰然落下, 拍击声, 失败
+floppy	a. 叭嗒叭嗒响的, 松软的
+flora	n. 植物群
+floral	a. 花似的, 花的, 植物的
+florist	n. 花匠, 花商, 花卉研究者
+flotation	[化] 浮; 浮游选矿
+flounder	vi. 挣扎, 折腾；错乱地做事或说话
+flour	n. 面粉, 粉沫, 碎粉
+flourish	vi. 繁荣, 茂盛, 活跃, 手舞足蹈
+flourishing	a. 繁茂的, 隆盛的, 繁荣的
+flout	vt. 嘲笑, 愚弄
+flow	n. 流程, 流动, 流量, 洋溢, 泛滥, 涨潮
+flower	n. 花, 开花植物, 精华, 盛时
+flowering	a. 开花的
+flowing	a. 流动的, 如流的, 平滑的
+flu	n. 流感, 流行性感冒
+fluctuate	vi. 变动, 起伏, 动摇
+fluctuating	v. 波动（fluctuate的ing形式）
+fluctuation	n. 变动, 波动, 动摇
+fluency	n. 流畅, 雄辩, 善辩
+fluent	a. 流利的, 流畅的
+fluff	n. 软毛, 柔毛, 绒毛, 错误, 无价值的东西
+fluffy	a. 毛绒绒的, 蓬松的, 空洞的, 无内容的, 不明确的
+fluid	n. 液体, 分泌液, 流体
+fluke	v. 侥幸成功
+fluorescent	n. 荧光
+fluoride	n. 氟化物
+flurry	n. 疾风, 飓风, 慌张
+flush	n. 流溢, 面红, 旺盛, 发烧, 惊飞的鸟, 同花牌
+flute	n. 笛, 横笛, 凹槽
+flutter	n. 摆动, 鼓翼, 烦扰
+flux	n. 流出, 涨潮, 变迁
+fly	n. 苍蝇, 两翼昆虫, 飞行
+flyer	n. 飞鸟, 飞行物, 飞行员, 快车, 传单, 飞跳
+flying	a. 飞的, 飘扬的, 飞速的
+foal	n. 驹
+foam	n. 泡沫, 水沫, 泡沫材料
+focal	a. 焦点的, 在焦点上的
+focus	n. 焦点, 焦距
+focused	a. 聚焦的；专心的
+fodder	n. 饲料, 草料, 素材, 弹药
+foe	n. 仇敌, 反对者, 敌人, 对手
+foetus	n. 胚胎, 胎儿
+fog	n. 雾, 迷惑, (割后的)最生草, 苔藓
+foggy	a. 雾深的, 模糊的
+foil	n. 箔, 烘托, 衬托
+fold	n. 折层, 折, 羊栏, 折痕, 信徒
+folded	v. 折叠；交叉合拢；失败垮台；把牲畜关在栏中（fold的过去…
+folder	n. 文件夹, 折纸机, 折叠式书本, 卷宗
+folding	a. 可折叠的
+foliage	n. 树叶, 植物
+folk	n. 人们, 家人, 亲属, 民族
+folklore	n. 民俗学, 民间风俗, 民间传说
+follicle	n. 小囊, 滤泡
+follow	vt. 跟随, 沿行, 遵循, 追求
+follow-through	n. 持久的贯彻, 持续
+follow-up	a. 继续的, 作为重复的
+follower	n. 从者, 属下, 追补者
+following	n. 下列各项, 部下, 追随者
+folly	n. 愚蠢, 荒唐事, 讽刺剧
+fond	a. 喜欢的, 宠爱的, 温柔的
+fondant	n. 软糖料
+fondly	adv. 溺爱地, 怜爱地, 情柔地
+fondness	n. 溺爱；爱好
+font	n. 字体, 字形, 洗礼盘, 泉
+food	n. 食物, 养料
+foodstuff	n. 食品, 粮食
+fool	n. 愚人, 受骗者, 奶油拌水果
+foolish	a. 愚蠢的, 傻的
+foot	n. 脚, 步调, 英尺, 底部, 末尾, 步兵
+footage	n. 英尺长度, 英板尺, (影片的)连续镜头
+football	n. 足球, 橄榄球
+footballer	n. 足球员, 足球选手
+footballing	a. 足球的；和足球运动有关的
+foothill	n. 山麓小丘
+foothills	n. 山麓丘陵地带; 前陆
+foothold	n. 立足处, 据点, 根据地
+footing	n. 站稳, 立足点, 立场, 关系
+footnote	n. 脚注
+footpath	n. 步道, 人行道, 小路
+footprint	n. 足迹
+footstep	n. 脚步, 脚步声, 足迹
+footwear	n. 鞋类, 靴类
+for	prep. 为, 因为, 至于
+forage	n. 粮草, 饲料, 搜寻粮草
+foray	vi. 侵略, 劫掠, 袭击
+forbes	n. 福布斯（美国出版及媒体集团）；福布斯（美国著名财经杂志）…
+forbid	vt. 禁止, 不准, 妨碍
+forbidden	a. 被禁止的, 严禁的
+forbidding	a. 严峻的, 可怕的, 令人难亲近的
+force	n. 力量, 武力, 势力, 影响力, 军队, 力, 效力
+forced	a. 被迫的, 强迫的, 用力的
+forceful	a. 有力的, 强烈的, 有说服力的
+forcefully	adv. 激烈地；强有力地；有说服力地
+forcible	a. 强制的, 强迫的, 有气力的
+forcibly	adv. 强制地, 用力地
+ford	n. 浅滩, 福特汽车
+fore	a. 在前的, 以前的
+forearm	n. 前臂
+forebear	n. 祖先, 祖宗
+forecast	n. 预想, 预测, 预报
+forecaster	n. 预报员
+forecasting	[计] 预报, 预测
+foreclosure	n. 取消抵押品赎回权
+forecourt	n. 前院
+forefinger	n. 食指
+forefront	n. 最前部, 最前线
+foreground	n. 前景, 最显著的位置
+forehead	n. 额, 前额, 前部
+foreign	a. 外国的, 外交的, 外省的, 外来的, 不相关的
+foreigner	n. 外国人, 外地人
+foreman	n. 领班, 工头, 陪审长
+foremost	a. 最初的, 最重要的
+forensic	a. 辩论的, 法院的, 关于法庭的
+forerunner	n. 先驱, 前兆
+foresee	vt. 预见, 预知
+foreseeable	a. 可预知的, 能预测的
+foresight	n. 远见, 深谋远虑
+forest	n. 森林, 林区
+forestall	vt. 预先阻止, 先...一步行动, 占先一步, 垄断, 阻碍
+forested	a. 草木丛生的
+forester	n. 林务员, 森林动物, 森林居民, 森林管理人
+forestry	n. 林学, 森林地
+forever	adv. 永远
+forfeit	n. 没收物, 罚金, 丧失
+forge	n. 熔炉, 铁工厂
+forgery	n. 伪造, 伪造罪, 伪造物
+forget	vt. 忘记, 忽略, 忘
+forgive	vt. 原谅, 宽恕, 免除
+forgiveness	n. 宽恕, 宽仁之心
+forgiving	a. 宽大的, 容许有错误的
+forgo	vt. 摒绝, 放弃
+forgotten	forget的过去分词
+fork	n. 叉子, 叉状物, 分岔
+forlorn	a. 孤独的, 悲惨的, 凄凉的
+form	n. 形状, 形体, 类型, 方式, 表格, 形式
+formal	a. 正式的, 形式的, 礼仪的, 拘于礼节的, 拘谨的
+formality	n. 礼节, 拘谨, 正式手续
+formalize	vt. 使正式, 使整形, 形式化
+formally	adv. 正式地, 形式上
+format	n. 开本, 版式, 形式, 格式
+formation	n. 形成, 构造, 编队
+formative	a. 有助于形成的, 造型的, 形成的
+former	a. 从前的, 前者的
+formerly	adv. 从前, 以前
+formidable	a. 巨大的, 优秀的, 可怕的, 艰难的
+formula	n. 客套语, 公式, 准则
+formulate	vt. 用公式表示, 明确叙述, 制订
+formulation	n. 系统陈述, 公式化, 配制
+forsake	vt. 放弃, 断念, 抛弃
+fort	n. 堡垒, 要塞, 易货站
+forte	n. 长处, 特长, 拿手, 优点
+forth	adv. 往前, 以后, 向外
+forthcoming	a. 即将来临的
+forthright	adv. 直率地, 直接地, 马上, 立即
+forthwith	adv. 立刻, 不犹豫地, 不延迟地
+fortieth	num. 第四十, 四十分之一
+fortified	a. 加强的
+fortify	vt. 设要塞于, 加强, 使坚强, 增加
+fortnight	n. 两星期
+fortress	n. 城堡, 要塞
+fortunate	a. 幸运的, 幸福的
+fortunately	adv. 幸运地, 幸亏
+fortune	n. 财富, 运气, 兴隆, 大量财产, 好运, 命运
+forty	num. 四十, 四十个
+forum	n. 论坛, 公开讨论的广场, 法庭, 讨论会
+forward	a. 向前的, 早的, 迅速的, 在前的, 进步的
+forwards	adv. 向前；今后
+fossil	n. 化石, 古物
+foster	a. 收养的, 养育的
+foul	a. 污秽的, 邪恶的, 恶臭的, 肮脏的, 恶劣的, 淤塞的
+found	vt. 建立, 创立, 铸造
+foundation	n. 基础, 根据, 建立
+founded	a. 有基础的
+founder	n. 创立者, 建立者
+founding	[计] 铸造
+fountain	n. 水源, 源, 喷泉, 泉水, 本源
+four	num. 四, 四个
+foursome	n. 四人的一组, 四人对抗赛
+fourteen	num. 十四, 十四个
+fourteenth	num. 第十四, 十四分之一
+fourth	num. 第四, 四分之一
+fowl	n. 鸟, 飞禽, 家禽
+fowler	n. 捕鸟者
+fox	n. 狐狸, 狡猾的人
+foyer	n. 门厅, 入门大堂
+fraction	n. 小部分, 破片, 分数
+fracture	n. 破碎, 骨折
+fractured	a. 断裂的；挫伤的；折裂的
+fragile	a. 易碎的, 脆的
+fragment	n. 碎片, 破片, 片段
+fragmentation	n. 分裂, 破碎
+fragmented	a. 成碎片的；片断的
+fragrance	n. 芬芳, 香味
+fragrant	a. 芬香的, 馥郁的, 愉快的
+frail	a. 脆弱的, 虚弱的, 意志薄弱的
+frailty	n. 弱点, 脆弱, 意志薄弱
+frame	n. 框, 结构, 体格
+framed	a. 遭到陷害的；有构架的
+framework	n. 结构, 骨架, 参照标准, 准则, 观点
+fran	n. 弗兰（Frances的昵称, 女子名）
+franc	n. 法郎
+frances	n. 弗朗西丝（女子名）
+franchise	n. 公民权, 特权, 特许经营权, 免赔额
+franchisee	n. 有代销权的人(或团体)
+francis	n. 弗朗西斯（男子名, 义为自由之人）
+francisco	n. 弗朗西斯科（男子名, 等于Francis）
+franco	a. 免费的
+frank	a. 坦白的, 率直的, 老实的
+frankenstein	n. 自己所创造而无法控制的事物, 人形的怪物, 作法自毙者
+frankfurt	n. 牛肉香肠, 猪牛肉混合香肠
+frankly	adv. 坦白地
+frantic	a. 狂乱的, 疯狂的
+frantically	adv. 狂暴地, 疯狂似地
+franz	n. 弗朗茨（Francis Ferdinand的德文名）
+fraser	n. 弗雷则河（加拿大西南部河流）；弗雷泽（男子名）
+fraternal	a. 兄弟的, 兄弟似的, 友爱的
+fraternity	n. 友爱, 互助会, 大学生联谊会
+frau	n. （德）夫人；已婚的女人
+fraud	n. 欺骗, 欺诈, 诡计, 骗子
+fraudulent	a. 欺诈的, 不正的, 不诚实的
+fraught	a. 含有...的, 伴着...的, 充满...的
+fray	n. 磨损, 打架, 争论
+frayed	a. 磨损的
+freak	n. 畸形人, 畸形物, 不正常的事物, 反复无常
+freckle	n. 雀斑, 斑点
+fred	n. 佛瑞德（男子名）
+freddie	n. 弗雷迪（男子名, 等于Freddy）
+frederick	n. 弗雷德里克（男子名）
+free	a. 自由的, 享受政治权力的, 允许的, 免费的, 丰富的
+freebie	n. 免费的东西；免费赠品（尤指戏院赠券）
+freedom	n. 自由, 坦率, 特权
+freehold	n. 自由保有, 不动产, 自由保有官职
+freelance	n. 自由作家, 自由投稿, 自由职业者
+freely	adv. 自由地, 随意地, 无拘束地, 直率地, 坦白地, …
+freeman	n. 自由民, 公民, 正会员
+freestyle	n. 自由式
+freeway	n. 高速公路
+freeze	vi. 冻结, 冷冻, 僵硬, 楞住
+freezer	n. 冰库, 冰箱, 冷冻库
+freezing	a. 冰冻的, 冷冻用的, 严寒的
+freight	n. 船货, 运费, 货运
+freighter	n. 租船人, 承运人, 托运人, 货船, 运输机
+frenetic	a. 发狂的, 狂热的
+frenzied	a. 狂热的, 狂乱的, 激怒的
+frenzy	n. 疯狂, 狂暴, 狂怒
+frequency	n. 频率, 频数
+frequent	a. 时常发生的, 频繁的, 快速的
+frequently	adv. 频繁, 经常地
+fresco	n. 湿壁画, 湿壁画技法
+fresh	a. 新鲜的, 新奇的, 另外的, 淡的, 精神饱满的, 冒失的
+freshly	adv. 新, 新近, 精神饱满
+freshman	n. 新手, 生手, 大学一年级学生, (美)中学一年级学生
+freshness	n. 新, 新鲜, 精神饱满
+freshwater	a. 江河湖泊的, 淡水的
+fret	n. 烦躁, 磨损, 焦急, 网状饰物
+freud	n. 佛洛伊德（856-1939, 奥地利心理分析学家及精神病…
+fri	abbr. 最终成品抽验（Final Random Inspe…
+friar	n. 修道士
+friction	n. 摩擦, 摩擦治疗, 不和
+fridge	n. 电冰箱
+fried	a. 油炸的
+friend	n. 朋友, 支持者, 赞助者
+friendliness	n. 友谊, 亲切, 亲密
+friendly	a. 友好的, 亲切的, 互助的
+friendship	n. 友谊, 友爱, 友善
+frigate	n. 装有大炮的快速帆船, 护卫舰
+fright	n. 惊骇, 吃惊
+frighten	vt. 使惊吓
+frightened	a. 受惊吓的, 受惊的, (非正式)害怕...的
+frightening	a. 令人恐惧的；引起突然惊恐的
+frightful	a. 可怕的, 惊人的, 丑的, 非常的
+frigid	a. 寒冷的, 严寒的, 冷淡的
+frill	n. (衣饰上的)皱边, 皱边纸饰
+fringe	n. 边缘, 端, 流苏, 穗, 初步
+frivolous	a. 轻佻的, 妄动的, 琐碎的
+frock	n. 女礼服, 连衣裙, 工装, 罩袍, 僧衣
+frog	n. 青蛙
+frolic	n. 嬉戏
+from	prep. 从, 来自, 根据
+front	n. 前面, 开头, 前线, 阵线, 态度
+front-runner	n. (赛跑中)领先的人, 竞争领先着
+frontal	a. 前面的, 正面的, 额的
+frontier	n. 边界, 边境
+frontiers	n. 边界( frontier的名词复数 ); 边境; 开发地…
+frontline	n. 前线; [体]锋线（包括大前锋, 小前锋, 中锋）
+frost	n. 霜, 冰冻, 冷漠
+frosted	a. 结霜的, 冻伤的, 无光泽的, 磨砂的, 因年老而变白的…
+frosting	n. 霜状白糖, 无光泽面, 装饰玻璃粉
+frosty	a. 霜冻的, 严寒的, 冷淡的
+froth	n. 泡, 泡沫, 琐物
+frown	n. 皱眉
+frozen	a. 冻结的, 冰冷的, 严寒的, 冻伤的, 冷酷的
+frugal	a. 节俭的, 朴素的
+fruit	n. 水果, 果类, 结果
+fruitful	a. 结果实的, 多实的, 产量多的
+fruition	n. 成就, 实现, 结果实
+fruitless	a. 不结果的, 不长果实的, 无子的
+fruity	a. 水果的, 有果味的, 有(低级)趣味的, 圆润的
+frustrate	vt. 挫败, 击败, 破坏
+frustrated	a. 失意的, 挫败的；泄气的
+frustrating	a. 令人沮丧的
+frustration	n. 挫折, 顿挫
+fry	n. 油炸食物, 鱼苗
+frying	v. 油炸, 油煎( fry的现在分词 ); 皮肤晒黑; 煎炸…
+ft	n. 英尺
+ftse	abbr. failed to sustain engraft…
+fuchsia	n. 倒挂金钟属植物
+fuck	vt. 与...性交, 欺骗, 诅咒
+fucking	a. 该死的, 难完成的, 难做的, 低劣的, 讨厌的, 丑恶…
+fudge	n. 虚构的故事, 谎言, 胡说
+fuel	n. 燃料, 木炭
+fugitive	a. 逃亡的, 短暂的, 难捉摸的
+fulfil	vt. 实践, 履行, 实行, 完成, 结束, 满足
+fulfill	vt. 实践, 履行, 实行, 完成, 结束, 满足
+fulfillment	n. 履行, 结束, 完成, 实现, 满意, 称心
+fulfilment	n. 履行, 结束, 完成, 实现, 满意, 称心
+full	n. 全部, 完整
+full-blown	a. 盛开的, 成熟的, (帆等)满张的
+full-length	a. 全长的, 等身的, 全身长的
+full-page	a. 全页的, 轰动的, 重要的, 头版的, 整版的
+full-scale	a. 原尺寸的, 全面的, 完全的
+full-size	完全长大的, 全身的, 全尺寸的
+full-time	a. 全部时间的, 专任的
+fullback	n. 后卫
+fullness	n. 满, 充满, 丰富
+fully	adv. 十分地, 完全地, 充分地
+fully-fledged	a. 成熟的, 训练有素的
+fumble	n. 摸索, 笨拙的行动, 漏球
+fume	n. 臭气, 烟, 激怒
+fun	n. 乐趣, 玩笑, 娱乐
+function	n. 官能, 职务, 功能, 函数
+functional	a. 功能的
+functionalist	n. 机能主义者
+functionality	[计] 功能性, 泛函性
+functioning	n. 运行, 运作；功能；机能；起酌（function的动名词）
+fund	n. 基金, 资金, 存款, 财源, 贮藏
+fundamental	n. 基本原理, 原则, 基波
+fundamentalism	n. 基要主义
+fundamentalist	n. 基要主义者
+fundamentally	adv. 基础, 首要, 主要, 十分重要, 基本, 根本, …
+fundamentals	n. 基本面；基本原理（fundamental的复数）
+funded	a. 成为有固定利息的长期借款的
+funding	[经] 债务转期
+funeral	n. 葬礼, 出殡
+fungal	a. 真菌, 突然发生而迅速生长的东西, 真菌类植物, 海绵肿…
+fungus	n. 真菌, 真菌类植物
+funk	n. 怯懦, 恐惧, 臭味
+funky	a. 畏缩的, 怯懦的, 恶臭的
+funnel	n. 漏斗, 漏斗状的东西, 烟囱
+funny	a. 好笑的, 有趣的, 滑稽的
+fur	n. 毛皮
+furious	a. 狂怒的, 激烈的, 吵闹的
+furiously	adv. 狂暴地；猛烈地
+furlong	n. 弗隆(英国长度单位)
+furnace	n. 火炉, 熔炉, 考验
+furnish	vt. 供给, 提供, 装设
+furnished	a. 家具, 有家具的
+furnishing	n. 家具, 服饰品, 陈设品, 设备
+furnishings	n. 家具；供应；穿戴用品（furnishing的复数）
+furniture	n. 家具, 帆具
+furore	n. 轰动, 勃然大怒, 公众的骚动, 狂热
+furrow	n. 犁沟, 车辙, 皱纹
+furry	a. 毛皮的, 盖着毛皮的, 似毛皮的
+further	a. 更远的, 此外的, 更多的
+furthermore	adv. 此外, 而且
+furthest	a. 最远的, 最遥远的
+furtive	a. 秘密的, 隐密的, 偷偷摸摸的
+fury	n. 愤怒, 狂暴, 狂怒的人
+fuse	n. 保险丝, 导火线
+fuselage	n. 机身
+fusion	n. 熔合物, 结合, 熔合
+fuss	n. 大惊小怪, 小题大作, 忙乱
+fussy	a. 易怒的, 爱挑剔的, 难取悦的, 易烦恼的
+futile	a. 无用的, 琐细的, 不重要的
+futility	n. 无用, 无益, 无价值
+future	n. 未来, 将来
+futuristic	a. 未来派的
+fuzzy	a. 有微毛的, 模糊的

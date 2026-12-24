@@ -1,0 +1,916 @@
+# ECDICT (MIT) 常用词 英→中释义 — lua/cand_hint_filter.lua
+ma'am	n. 夫人, 女王, 公主
+mac	n. 防水胶布, (英)雨衣, 老兄, 老弟
+macabre	a. 以死亡为主题的, 可怕的
+macaroni	n. 通心面, 纨绔子弟
+macdonald	n. 麦克唐纳（姓氏）；麦当劳快餐店
+machine	n. 机器, 机械装置, 机构, 自动售货机, 机械般工作的人
+machinery	n. 机器, 机械装置, 机构
+machinist	n. 机械师, 机械安装修理工, 机械工
+macho	[医] 结节型皮肤利什曼病
+mackenzie	n. 麦肯齐河（又译“马更些河”, 加拿大西北部河流）；麦肯齐…
+mackerel	n. 鲭
+macro	pref. 宏
+macroeconomic	n. 整体经济
+mad	a. 疯狂的, 发疯的, 生气的, 愚蠢的, 狂欢的
+madam	n. 女士, 夫人
+madame	n. 夫人, 小姐, 太太, 女士, 主妇, (非正式)喜欢差…
+madden	vt. 使发狂, 激怒
+made	a. 人工制成的, 成功的, 创造的
+madly	adv. 发狂地, 精神失常地, 愚蠢地
+madman	n. 疯子, 精神病患者
+madness	n. 疯狂, 愚蠢的行为
+madras	n. 马德拉斯薄棉布
+maestro	n. 音乐大师, 大音乐家
+mafia	n. 黑手党, 秘密政党
+magazine	n. 杂志, 仓库, 弹盒, 胶卷盒
+mage	n. 博学者；魔术师
+maggot	n. 狂想, 空想, 蛆
+magic	n. 魔术, 魔法
+magical	a. 魔术的, 有魔力的, 不可思议的
+magically	adv. 用魔法地；如魔法般地
+magician	n. 魔术家, 幻术家, 术士
+magistrate	n. 长官, 法官, 推事
+magnate	n. 大官, 巨头
+magnesium	n. 镁
+magnet	n. 磁铁, 有吸引力之人, 有吸引力之物
+magnetic	a. 有磁性的, 有吸引力的, 催眠术的
+magnification	n. 扩大, 放大率, 放大的复制品
+magnificent	a. 华丽的, 高尚的, 宏伟的
+magnify	vt. 放大, 扩大, 赞美, 夸大
+magnitude	n. 巨大, 重大, 重要, 大小, 数量, 星等(指星的亮度)
+magnolia	n. 木兰, 浅桃红色
+magnus	[医] 大的
+magpie	n. 鹊, 珍种家鸽, 饶舌的人
+mahogany	n. 桃花心木, 红褐色
+maid	n. 少女, 未婚女子, 女仆
+maiden	n. 年轻未婚女子, 少女, 处女
+mail	n. 邮件, 邮政, 邮递, 盔甲
+mailbox	n. 邮筒, 邮箱
+mailing	n. 邮寄, 投递, 邮件, 农场租金
+maim	vt. 使残废, 使不能工作, 使伤残
+main	n. 主要部分, 干线, 体力, 力量, 主群组
+mainframe	n. 主机
+mainland	n. 大陆, 本土
+mainline	n. 主线, 干线
+mainly	adv. 主要地, 大抵
+mains	n. 电源, 网路, 干线
+mainstay	n. 主桅支索, 支柱, 中流砥柱
+mainstream	n. 主流
+maintain	vt. 维持, 维修, 保持, 坚持, 供养, 主张
+maintenance	n. 维护, 保持, 维修, 生活费用, 坚持, 扶养
+maize	n. 玉蜀黍, 黄色
+majestic	a. 宏伟的, 庄严的
+majesty	n. 最高权威, 威严, 王权, 雄伟, 庄严
+major	n. 主修课, 成年人, 陆军少校
+majority	n. 多数, 大半
+make	vt. 制造, 安排, 创造, 构成, 使得, 产生, 造成,…
+makeover	n. 化妆美容；大转变
+maker	n. 制造者, 上帝
+makeshift	n. 权宜之计, 临时代用品
+makeup	n. 组成, 性格, 化妆品, 化装(术), 虚构, 补考
+making	n. 制造, (手工)制造业, 制作, 形成, 发展, 要素,…
+malaise	n. 不舒服
+malaria	n. 疟疾, 瘴气
+malcolm	n. 马尔科姆（男子名）
+male	n. 男人, 雄性动物
+malevolent	a. 有恶意的, 坏心肠的
+malfunction	n. 故障, 失灵, 疾病
+malice	n. 恶意, 蓄意害人, 怨恨
+malicious	a. 怀恶意的, 恶毒的
+malign	a. 有害的, 恶性的, 有恶意的
+malignant	a. 有恶意的, 恶性的, 有害的
+mall	n. 林荫路
+malnutrition	n. 营养失调, 营养不良
+malpractice	n. 不当治疗, 不端行为, 渎职
+malt	n. 麦芽
+mam	n. [英方]妈（等于mamma）
+mama	n. 妈妈
+mammal	n. 哺乳动物
+mammalian	n. 哺乳动物
+mammogram	[医] 乳房X线照片
+mammoth	n. 猛犸, 庞然大物
+man	n. 男人, 人类, 人
+man-made	a. 人造的
+manage	vi. 处理
+manageable	a. 易办的, 易管理的, 易控制的
+managed	a. 与中央化计划及管制有关的；托管的
+management	n. 经营, 支配, 管理
+manager	n. 经理, 管理员, 管理器
+managerial	a. 管理的
+managing	a. 管理的, 节约的
+mandarin	n. 中国官话, 国语, 满清官吏, 柑橘
+mandate	n. 命令, 指令, 要求
+mandatory	a. 命令的, 托管的
+mandy	n. 曼蒂（女子名）；[药]镇静片（等于Mandrax）
+mane	n. 鬃毛
+maneuver	n. 演习, 调遣, 策略
+mangle	vt. 乱砍, 损坏, 轧布
+mango	n. 芒果
+manhood	n. 成年, 勇气, 男儿
+mania	n. 狂躁, 热衷, 狂热
+maniac	a. 发狂的, 癫狂的, 疯狂的
+manic	a. 躁狂的
+manicure	n. 修指甲术, 修指甲, 修指甲师
+manifest	n. 载货单, 运货单, 旅客名单
+manifestation	n. 显示, 证明, 示威运动
+manifestly	adv. 明白地
+manifesto	n. 宣言, 声明
+manipulate	vt. 操纵, 利用, 操作, 巧妙地处理, 假造
+manipulation	n. 操作, 处理
+manipulative	a. 处理的, 巧妙处理的, 操纵的
+mankind	n. 人类, 男性
+manly	a. 象男人的, 强壮的, 适于男人的
+mann	n. 曼（姓氏）；曼恩法案（美国国会1910年6月通过的一项法…
+manned	a. 有人驾驶的, 有人操纵的
+mannequin	n. 服装模特儿, 人体模型
+manner	n. 样子, 礼貌, 风格
+mannered	a. 守规矩的, 矫饰的
+mannerism	n. 矫揉造作, 习性
+manoeuvre	n. 调遣, 演习, 策略
+manor	n. 庄园
+manpower	n. 人力
+mansfield	n. 曼斯菲尔德（姓氏）
+mansion	n. 大厦, 宅邸
+manslaughter	n. 杀人, 过失杀人罪
+mantel	n. 壁炉架
+mantelpiece	n. 壁炉台, 壁炉架
+mantle	n. 斗篷, 罩子, 披风
+mantra	颂歌, 咒语(尤指四吠陀经典内作为咒文或祷告唱念的)
+manual	n. 手册, 指南
+manually	adv. 用手
+manuel	n. 曼纽尔（男子名）；曼努埃尔二世（拜占庭皇帝约翰五世的次子）
+manufacture	n. 产品, 制造
+manufactured	a. 制造的, 已制成的
+manufacturer	n. 制造业者, 厂商
+manufacturing	n. 制造业
+manure	n. 肥料, 粪肥
+manuscript	n. 手稿, 原稿, 底稿
+manville	n. 曼维（地名）
+many	n. 多数, 多数人
+map	n. 地图, 天体图, 映像
+maple	n. 枫, 枫木, 淡棕色
+mapping	[计] 映射; 变换; 映象
+mar	vt. 损毁, 损伤, 糟蹋
+marathon	n. 马拉松, 耐力的考验
+marble	n. 大理石, 石弹, 雕刻品
+marc	n. 榨渣
+march	n. 三月, 进行, 行军, 步伐, 长途跋涉, 进行曲, 边界
+marching	[计] 步进式的
+marco	n. 马尔科（人名）；显示地图；展现地图
+mare	n. 母马, 母驴, 月球表面阴暗部
+margaret	n. 玛格利特（女子名）
+margarine	n. 人造黄油
+margin	n. 页边的空白, 边缘, 界限, 余裕, 差数, 差额, 保…
+marginal	a. 边缘的, 最低限度的, 有旁注的
+marginalize	vt.使处于社会边缘,使脱离社会发展进程, 忽视,排斥
+marginally	adv. 记在页边, 有旁注, 边缘, 边沿地区, 边际, 限…
+marianne	n. 玛丽安（法兰西共和国或其政府的绰号, 因以女性为其化身,…
+marie	n. 玛丽（女子名）
+marigold	n. 万寿菊, 金盏花
+marijuana	n. 大麻
+marilyn	n. 玛里琳（女子名）
+marina	n. 码头
+marinade	n. 腌泡汁
+marinate	vt. 用腌泡汁腌/泡(肉/鱼)
+marine	n. 舰队, 水兵, 海景画
+mariner	n. 水手
+mario	n. 马里奥（男子名）
+marion	n. 马里恩（男子名）
+marital	a. 丈夫的, 婚姻的, 夫妇间的
+maritime	a. 海的, 海上的, 海事的, 沿海的, 海员的
+marjorie	n. 马乔里（女子名）
+mark	n. 标志, 分数, 马克, 痕迹, 斑点, 靶子, 刻度, …
+marked	a. 有记号的, 显著的, 醒目的
+markedly	adv. 显著地, 醒目地, 明显地
+marker	n. 作记号的人, 记分员, 书签, 纪念碑, 里程碑, 标识…
+market	n. 市场, 交易, 集市, 推销地区, 行情, 市面, 销路
+marketable	a. 可销售的, 销路好的, 市场的
+marketeer	n. 市场商人
+marketer	n. 赶集者, 市场商人
+marketing	n. 行销, 买卖
+marketplace	n. 市场
+markham	n. 马卡姆（姓氏）
+marking	n. 印记, 印, 分
+marks	n. 标记, 记号；唛头, 分数；台面标志
+marksman	n. 射手, 狙击兵, 神射手
+marlborough	n. 马尔堡（姓氏）
+marmalade	n. (橘子等制成的)果酱
+maroon	n. 逃亡黑人奴隶, 褐紫红色, 爆竹
+marquee	n. 大帐篷, 遮篷, 选取框
+marquis	n. 侯爵
+marriage	n. 婚姻, 结婚, 婚礼, 合并
+married	a. 已婚的, 婚姻的
+marrow	n. 髓, 骨髓, 精华, 活力, 配偶
+marry	vt. 与...结婚, 娶, 嫁
+marsh	n. 沼泽, 湿地
+marshal	n. 元帅, 陆空军高级将官, 典礼官, 执法官
+martial	a. 战争的, 军事的, 尚武的, 威武的
+martini	n. 马提尼（一种鸡尾酒, 等于Martini）
+martyr	n. 烈士, 受苦者, 受难者
+martyrdom	n. 殉教, 殉难, 殉节
+marvel	n. 奇异事物, 罕见例子
+marvellous	a. 奇异的, 神奇的, 奇迹般的, 惊人的, 不可思议的, …
+marvellously	adv. 绝妙地, 惊奇地, 不可思议地
+marvelous	a. 令人惊异的, 了不起的, 不平常的
+marx	n. 马克思（无产阶级的伟大领袖）
+mary	n. 玛丽（女子名）
+mascara	n. 染眉毛油
+mascot	n. 福神, 吉祥的东西
+masculine	n. 阳性, 男性
+masculinity	n. 男子气, 刚毅, 大丈夫气概
+mash	n. 碎麦芽, 饲料, 糊状物
+mashed	a. 捣烂的；被捣成糊状的；捣碎的
+mask	n. 面具, 假面具, 掩饰, 石膏面模
+masked	a. 戴假面具的, 隐现的, 伪装的
+masking	[计] 屏蔽, 掩蔽, 掩模
+masochism	n. 被虐待狂, 受虐狂
+mason	n. 泥瓦匠, 共济会会员
+masonry	n. (建筑物的)砖石部分
+masquerade	n. 化装舞会, 伪装
+mass	n. 块, 大多数, 质量, 大量, 群众, 弥撒
+mass-produce	vt. 大量生产
+massacre	n. 大屠杀
+massage	n. 按摩, 揉
+massive	a. 大而重的, 宽大的, 宏伟的
+massively	adv. 大而重, 厚实, 粗大, 强有力, 结实, 魁伟, …
+mast	n. 桅, 桅杆, 杆
+master	n. 主人, 硕士, 大师, 母机
+mastermind	n. 优秀策划者, 才子
+masterpiece	n. 杰作, 名著
+mastery	n. 征服, 统治权, 优势, 精通, 掌握
+masturbate	v. 手淫
+mat	n. 垫, 丛, 衬边
+match	n. 比赛, 火柴, 对手
+matched	a. 相配的；敌得过的
+matching	a. 相同的, 协调的
+matchup	n. 火柴, 比赛, 竞赛, 匹配, (足球, 捧球, 蓝球)…
+mate	n. 配偶, 对手, 助手, (象棋)将死
+mater	n. 母亲
+material	n. 材料, 物资, 素材, 布料, 资料
+materialise	vi.vt. (使)物质化, (使)具体化, (使)追求物质利…
+materialism	n. 唯物主义
+materialize	vt. 赋予实质, 使体现, 物质化
+materially	adv. 实质上, 重大, 物质上
+maternal	a. 母亲的, 母系的, 母方的
+maternity	n. 母性, 怀孕, 妇产科医院
+math	n. 数学
+mathematical	a. 数学的, 精确的
+mathematician	n. 数学家
+mathematics	n. 数学
+maths	n. 数学
+mating	n. 交配
+matrimonial	a. 与婚姻有关的, 婚礼的
+matrix	n. 母体, 子宫, 基质, 脉石, 模型, 矩阵
+matron	n. 妇女, 主妇, 女总管
+matt	a. 表面暗淡的, 无光泽的, 表面粗糙的, 不光滑的
+matter	n. 事件, 物质, 原因, 素材, 实体, 重要
+matter-of-fact	a. 事实的, 实际的, 事务性的, 平淡的
+matthews	n. 马修斯（姓氏名）
+mattress	n. 床垫, 空气垫, 沉床
+mature	a. 成熟的, 到期的, 充分考虑的
+maturity	n. 成熟, 完备, 到期
+maud	n. 灰格子呢披衣, 灰格子呢旅行毯
+maul	n. 大槌
+maureen	n. 莫林（女子名）
+maurice	n. 莫里斯（男人名）
+mauve	n. 苯胺紫, 淡紫色
+maverick	n. 未烙饲主印记的小牛, 持不同意见的人
+maximise	vt. 把...增加到最大限度, 把...扩大到最大限度, 充…
+maximize	vt. 取...最大值, 使增加(或扩大)到最大限度
+maximum	n. 极点, 最大量, 极大
+maxwell	n. 麦克斯韦
+may	n. 五月
+maybe	adv. 也许, 大概
+mayhem	n. 蓄意的破坏, 故意的伤害罪
+mayonnaise	n. 蛋黄酱
+mayor	n. 市长
+mayoral	a. 市长的
+maze	n. 迷宫, 迷惘
+mba	abbr. 工商管理学硕士（Master of Busines…
+mccarthy	n. 麦卡锡（姓氏）
+mcdonald	n. 麦克唐纳（男子名）；麦当劳（快餐店名称）
+me	pron. 我
+mead	n. 蜂蜜酒, 草地
+meadow	n. 草地, 牧场
+meager	a. 质量差的, 贫乏的, 不毛的, 瘦的
+meagre	a. 瘦的, 不毛的, 贫乏的, 贫弱的, 少量的, 力量不够…
+meal	n. 一餐, 膳食, 粗粉
+mean	a. 低劣的, 卑贱的, 简陋的, 吝啬的, 惭愧的, 平均的…
+meander	n. (河流的)蜿蜒, 漫步, 迂回旅行
+meaning	n. 意义, 含义, 目的, 意图
+meaningful	a. 意味深长的
+meaningless	a. 无意义的
+means	n. 方法, 手段, 工具, 财产, 收入
+meant	mean的过去式和过去分词
+meantime	n. 间隔时间, 其时
+meanwhile	n. 其时, 其间
+measles	n. 麻疹, 风疹, 家畜囊尾蚴病, 米珠
+measurable	a. 可测量的, 不久的, 重要的
+measure	n. 尺寸, 量度器, 量度标准, 测量, 量具, 程度, 范…
+measured	a. 整齐的, 慎重的, 基于标准的
+measurement	n. 尺寸, 度量, 度量单位
+measuring	n. 测量
+meat	n. 肉, 餐, 食物
+meaty	a. 肉的, 似肉的, 多肉的
+mechanic	n. 机械工, 技工
+mechanical	a. 机械的, 机械性的, 力学的
+mechanically	adv. 机械, 用机械, 机械学, 物理, 力学, 呆板, …
+mechanism	n. 机械, 机构, 结构, 机理, 技巧
+mechanize	vt. 使机械化, 用机械装置, 机动化
+medal	n. 奖牌, 勋章
+medalist	n. 奖章获得者, 奖章设计者, 奖章制作者, 勋章制作者, …
+medallion	n. 大奖章, 圆形浮雕, 圆形装饰
+medallist	n. 奖章获得者
+meddle	vi. 干涉, 干预, 擅自摸弄
+media	n. 媒体
+median	a. 中央的, 中间的, 正中的
+mediate	a. 居间的, 间接的
+mediation	n. 调停, 调解, 中介
+mediator	n. 调停者, 传递者, 基督
+medic	n. 苜蓿属植物, 医师, 医科学生
+medicaid	n. 医疗补助方案, 医疗补助项目
+medical	n. 医生, 体格检查
+medically	adv. 医学, 医疗, 医术, 内科, 医药
+medication	n. 药物治疗, 药物处理, 医药
+medicinal	a. 药用的, 药的, 有益的
+medicine	n. 药, 医学, 内科
+medieval	a. 中古的, 中世纪的
+mediocre	a. 不好不坏的, 通常, 平凡的
+mediocrity	n. 平常, 平庸之才
+meditate	vt. 想, 考虑, 计划
+meditation	n. 沉思, 冥想
+medium	n. 媒体, 方法, 媒介
+medium-sized	a. 中型的, 中等大小的
+medium-term	a. 中期的
+medley	n. 混合, 混杂, 杂录
+meek	a. 温顺的, 逆来顺受的
+meet	n. 会, 集会
+meeting	n. 会议, 会面
+megabyte	n. [计]兆字节
+mel	[医] 蜂蜜
+melancholy	n. 忧郁, 悲哀, 愁思
+melanie	n. 梅勒妮（女子名）
+meld	v. 混合, 合并
+melissa	[医] │蜜蜂花, 蜜里萨香草
+mellow	a. 成熟的, 醇的, 熟练的
+melodic	a. 有旋律的, 旋律美妙的
+melodrama	n. 音乐剧, 传奇剧, 戏剧似的事件
+melodramatic	a. 传奇剧风格的, 戏剧似的, 夸张的
+melody	n. 曲子, 美妙音乐, 曲调
+melon	n. 瓜, 甜瓜, 红利, 赃物
+melt	n. 熔化, 熔化物, 溶解
+meltdown	[经] 销毁(货币等), 变卖(财产)
+melted	melt的过去式和过去分词
+melting	a. 熔化的, 温柔的, 令人感动的, 甜美的
+member	n. 成员, 会员
+membership	n. 会员的资格, 全体会员, 会员数目
+membrane	n. 薄膜, 膜, 羊皮纸
+memento	n. 纪念物, 令人回忆的东西
+memo	n. 备忘录
+memoir	n. 传记, 实录, 追思录, 回忆录, 自传
+memorabilia	n. 值得纪念的事物, 大事记
+memorable	a. 值得纪念的, 难忘的
+memorandum	n. 备忘录, 外交备忘录, 交易备忘录
+memorial	n. 纪念物, 请愿书
+memorize	vt. 记住, 熟记, 背熟
+memory	n. 记忆, 记忆力, 回忆, 纪念, 存储
+menace	n. 威胁, 胁迫
+menacing	a. 恐吓的, 威胁的
+mend	n. 改进, 修补, 好转
+meningitis	n. 脑膜炎
+menopause	n. 绝经期
+menstrual	a. 月经的, 一月一次的, 每月的
+menstruate	vi. 有月经
+mental	a. 心智的, 精神病的, 心理的, 颏的
+mentality	n. 精神力, 智力, 头脑作用, 心态
+mentally	adv. 心理上, 精神上, 智力上
+mention	n. 提到, 言及, 陈述
+mentor	n. 指导者, 良师益友
+menu	n. 菜单, (功能)选择单
+mercantile	a. 商业的, 商人的
+mercedes	n. 梅塞德斯（人名）；梅赛德斯（公司名）
+mercenary	n. 唯利是图者, 雇佣兵
+merchandise	n. 商品, 货物
+merchandising	[经] 商品销售, 商品学, 推销
+merchant	n. 商人, 店主
+mercia	n. 麦西亚（中世纪早期七国时代的七国之一, 位于今英格兰中部）
+mercifully	adv. 仁慈地
+merciless	a. 无慈悲心的, 残忍的
+mercury	n. 水银, 汞, 使者
+mercy	n. 仁慈, 宽恕, 慈悲, 怜悯, 幸运
+mere	n. 小湖, 池塘
+merely	adv. 只
+merge	vt. 使合并, 使消失, 吞没
+merger	n. 合并, 归并
+meringue	n. 糕饼, 蛋白甜馅饼, 蛋白甜饼, 蛋白酥皮筒/酥皮卷, …
+merit	n. 优点, 功绩, 价值, 功过, 真相
+mermaid	n. 美人鱼, 善泳的女子
+merrily	adv. 愉快地, 高兴地
+merry	a. 快乐的, 愉快的, 嬉戏作乐的
+mesa	n. 台面, 岩滩, 平顶山
+mesh	n. 网孔, 网丝, 网眼, 网状物, 圈套, 陷阱, 啮合
+mesmerize	vt. 施催眠术, 迷住, 迷惑
+mess	n. 食堂, 伙食, 用膳, 一份食品, 混乱, 乱七八糟, …
+message	n. 消息, 通讯, 讯息, 教训, 预言, 广告词
+messenger	n. 报信者, 使者
+messiah	n. 弥赛亚
+messy	a. 散乱的, 污秽的, 麻烦的
+met	meet的过去式和过去分词
+metabolic	a. 变化的, 变形的, 新陈代谢的
+metabolism	n. 新陈代谢, 变态
+metal	n. 金属, 金属制品, 合金, 本质, 质料
+metallic	a. 金属的, 含金属的, 产生金属的
+metamorphosis	n. 蜕变, 变质, 变形
+metaphor	n. 隐喻
+metaphorical	a. 隐喻性的, 比喻性的
+metaphysical	a. 形而上学的, 纯粹哲学的, 抽象的
+metaphysics	n. 形而上学, 玄学, 空头理论
+mete	vt. 量, 测量, 分配
+meteor	n. 流星, 大气现象
+meteorite	n. 陨星
+meteorological	a. 气象的, 气象学的
+meter	n. 米, 公尺, 仪表, 计量器
+methane	n. 甲烷, 沼气
+method	n. 方法, 办法, 条理, 秩序
+methodical	a. 有方法的, 有系统的
+methodically	adv. 有系统地, 有方法地
+methodist	n. 墨守成规者
+methodological	a. 方法的
+methodology	n. 方法学, 方法论
+meticulous	a. 一丝不苟的, 精确的, 过细的
+meticulously	adv. 过细地, 细致地
+metre	n. 公尺, 格律, 韵律
+metric	a. 公尺的, 公制的, 计量的
+metro	n. 地铁
+metropolis	n. 大都市, 重要中心, 首府
+metropolitan	n. 大都市居民, 都主教, 宗主国的公民
+mews	n. 小街, 街道, 小巷, 马厩
+meyer	n. 迈耶（日耳曼语, 指首席侍从或农夫）
+mhm	（表示同意或在听对方说话）哦, 嗯
+michael	n. 迈克尔（男子名）
+michel	n. 米歇尔（男子名）
+mickey	n. 精神, 骄气
+micky	n. 精神；骄气
+micro	[计] 表示"小","微","微量","百分之一"
+micro-organism	n. 微生物
+microbe	n. 微生物, 细菌
+microbial	a. 微生物的, 由细菌引起的
+microchip	n. 微型集成电路片, 微片, 芯片
+microcomputer	n. 微电脑, 微机
+microcosm	n. 小宇宙, 小世界, 人类
+microorganism	n. 微生物, 微小动植物
+microphone	n. 扩音器, 麦克风
+microprocessor	n. 微处理器
+microscope	n. 显微镜
+microscopic	a. 显微镜的, 用显微镜可见的, 微观的, (非正式)极微小…
+microsystem	[计] 微系统
+microwave	n. 微波
+mid	a. 中间的, 中央的, 中部的
+midday	n. 正午, 中午
+middle	n. 中央, 中间, 腰部
+middle-aged	a. 中年的
+middleman	n. 中间人
+middlesex	n. 米德尔塞克斯（英国地名）；米都塞克斯大学（Middles…
+middleton	n. 米德尔顿（姓氏）
+midfield	n. 球场中央部分
+midfielder	n. 中场队员
+midland	n. 中部地方, 内地
+midlife	n. 中年
+midnight	n. 午夜, 子夜, 半夜
+midst	n. 中间
+midsummer	n. 仲夏, 夏至期
+midterm	a. 中期的
+midtown	n. 商业区与住宅区之间的地区
+midway	n. 中途, 中间, 娱乐场
+midweek	n. 周中, 星期三
+midwestern	a. 美国中西部的
+midwife	n. 助产士, 接生婆
+might	n. 力量, 权力
+mighty	n. 有势力的人
+migraine	n. 严重的周期性偏头痛
+migrant	n. 候鸟, 移居者
+migrate	vi. 移动, 移往, 随季节而移居
+migration	n. 移民, 移往, 移动
+migratory	a. 迁移的, 流浪的
+mike	vi. 偷懒, 游手好闲
+mild	a. 温和的, 温柔的, 淡味的, 适度的, 轻微的, (肥皂…
+mildly	adv. 柔和地, 和善地, 适度地
+mildred	n. 米尔德里德（女子名, 意为温柔、和善的）
+mile	n. 英里, 很大距离
+mileage	n. 英里数
+miles	n. 英里（1英里约合1609米, mile的复数形式）
+milestone	n. 里程碑, 里程石, 里程标
+milieu	n. 周围, 社会环境, 环境, 表达的手法
+militant	a. 好战的
+militarily	adv. 在军事上
+military	n. 军队
+militia	n. 义勇军, 民兵组织, 国民军
+militiaman	n. 国民兵, 民兵
+milk	n. 奶, 乳状物
+milkman	n. 牛奶商, 送奶工, 挤奶的男人
+milky	a. 乳状的, 乳白色的, 柔和的
+mill	n. 压榨机, 磨坊, 制造厂
+millennium	n. 千禧年, 一千年
+miller	n. 厂主, 蛾
+millet	n. 稷, 粟, 黍
+millie	n. 米莉（女子名）
+milligram	n. 毫克
+millimeter	n. 毫米
+millimetre	n. 毫米
+milling	n. 磨, 制粉, 轧齿边
+million	n. 百万, 无数
+millionaire	n. 百万富翁, 大富豪
+millionth	a. 第一百万的, 百万分之一的
+mills	n. 米尔斯（人名）
+milton	n. 米尔顿（男子名, 英国诗人）
+mime	n. 哑剧, 小丑, 滑稽戏
+mimic	a. 模仿的, 摹拟的
+min	abbr. 部长（Minister）；部（Ministry）
+mince	n. 切碎物
+minced	v. 切碎( mince的过去式和过去分词 ); 剁碎; 绞碎…
+mind	n. 思想, 愿望, 智力, 记忆, 心理, 情绪, 理智, …
+minder	n. 看守者, 照顾者
+mindful	a. 深切注意的, 留神的, 留心的
+mindless	a. 没头脑的, 不小心的, 不留神的
+mine	n. 矿, 矿藏, 地雷
+minefield	n. 布雷区, 布雷水域, 布雷场
+miner	n. 矿工, 开矿机, 坑道工兵
+mineral	n. 矿物, 无机物, 苏打水
+mingle	v. (使)混合
+mini	n. 同类中的极小者, 微型汽车, 超短裙
+miniature	n. 缩图, 小画像
+minibus	n. 中客车, 小型公共汽车
+minimal	a. 最小的, 极微的, 最小限度的
+minimalist	n. 极简抽象派艺术家
+minimally	adv. 最低限度地；最低程度地
+minimise	vt. 使减到最少/最小, 使降到最低限度, 使缩到最小, 极…
+minimize	vt. 将...减到最少
+minimum	a. 最小的, 最低的
+mining	n. 采矿
+miniseries	n. 电视连续短剧
+minister	n. 部长, 牧师, 公使
+ministerial	a. 部长的, 内阁的, 执政的
+ministry	n. 部, 内阁, 服务
+minivan	n. 小型货车
+mink	n. 貂, 貂皮衣
+minnow	n. 鲤科淡水小鱼
+minor	n. 未成年人, 副修科目
+minority	n. 少数, 未成年, 少数民族
+minster	n. 修道院附属的教堂, 大教堂
+minstrel	n. 吟游诗人
+mint	n. 薄荷, 造币厂, 巨额
+minus	n. 负号, 不足
+minuscule	n. 小书写体, 小写字
+minute	n. 分, 分钟, 片刻, 备忘录, 笔记
+miracle	n. 奇迹, 奇事
+miraculous	a. 奇迹的, 不可思议的
+miraculously	adv. 超自然, 非凡, 不可思议, 令人惊叹, 象奇迹一样…
+miranda	n. 米兰达（女子名）
+mire	n. 泥沼, 泥泞
+miriam	n. 米里亚姆（女子名）；[圣经]米里亚姆（希伯来女先知, 摩…
+mirror	n. 镜子, 写真, 典范
+miscalculate	vt. 误算
+miscarriage	n. 失败, 误送, 流产
+miscellaneous	a. 各种的, 多方面的
+mischief	n. 损害, 伤害, 灾祸, 恶作剧, 淘气
+mischievous	a. 淘气的, 有害的, 恶作剧的, 胡搅的
+misconception	n. 误解
+misconduct	vt. 办错, 使行为不端
+misdemeanor	n. 行为不检, 品行不良, 轻罪, 不端行为
+misdemeanour	n. 行为不端
+miserable	a. 悲惨的；痛苦的；卑鄙的
+miserably	adv. 非常不幸地, 可悲地, 贫困地
+misery	n. 痛苦, 悲惨, 不幸, 穷困
+misfit	n. 不适合, 不适合的东西, 不适应环境的人
+misfortune	n. 不幸, 灾祸, 坏运气
+misgiving	n. 疑虑, 不安, 害怕, 担扰, 疑惧
+misguided	a. 被误导的
+mishap	n. 不幸之事, 灾祸, 恶运
+misinformation	n. 错误的消息, 误传
+misinterpret	vt. 曲解
+misjudge	v. 判断错
+mislead	vt. 误导
+misleading	a. 引入歧途的, 使人误解的, 骗人的
+mismanagement	n. 管理不善；处置失当
+misplace	vt. 放错地方
+misplaced	a. 错位的; 寄托错的
+misrepresent	vt. 不如实地叙述(或说明), 不称职地代表
+misrepresentation	[计] 错误表示法
+miss	n. 失误, 避免, 失败, 小姐
+missed	v. 投偏；未抓住；错过（miss的过去分词）
+missile	n. 发射物, 导弹, 飞弹, 火箭
+missing	a. 不见的, 缺少的
+mission	n. 任务, 代表团, 使命, 传教团
+missionary	n. 传教士, 负有任务者, 工作人员
+mist	n. 雾, 迷蒙, 朦胧不清
+mistake	n. 错误, 误会
+mistaken	a. 犯错的, 错误的
+mistakenly	adv. 错误地, 被误解地
+mistreat	vt. 虐待
+mistress	n. 主妇, 女主人, 情妇
+mistrust	n. 不信任, 疑惑
+misty	a. 有雾的, 模糊的, 笼罩着雾的
+misunderstand	vt. 误解, 误会
+misunderstanding	n. 误会, 误解
+misunderstood	misunderstand的过去式和过去分词
+misuse	n. 误用, 滥用
+mitch	vi. [方言]逃学
+mitchell	n. 米切尔（男子名, 等于Michael）
+mite	n. 尽绵薄之力的捐献, 细微, 微少, 螨
+mitigate	vt. 温和, 缓和, 减轻
+mitigation	n. 缓和, 减轻
+mix	n. 混合物, 混乱, 糊涂
+mixed	a. 混合的, 形形色色的, 弄糊涂的
+mixer	n. 混合者, 混合器, 搅拌机, 搅拌器, 混频器, (非正…
+mixing	n. 混合, 混频
+mixture	n. 混合, 混淆, 混合物
+mk	abbr. （圣经）马可福音（Mark）
+mm	毫米
+mmm	[医] 毫微米
+mo	n. 顷刻, 瞬间, 函购, 邮购, 军医, 军医主任, 汇票…
+moan	n. 呻吟, 悲叹
+moat	n. 壕沟, 护城河
+mob	n. 暴民, 民众, 暴徒
+mobile	a. 移动的, 易变的, 机动的
+mobilise	vi.vt. 动员, 松动, 使活动, 调动, 发动
+mobility	n. 可动性, 流动性, 机动性
+mobilization	n. 动员, 调动, 活动法
+mobilize	vt. 动员, 调动, 使流通
+mock	n. 嘲笑, 戏弄, 模仿
+mockery	n. 嘲弄, 笑柄, 歪曲
+mocking	a. 嘲弄的
+mod	a. 现代派的, 时髦的
+modality	n. 样式, 形式, 形态
+mode	n. 模态, 调式, 样式, 文体, 状态, 方式, 风尚
+model	n. 模型, 模范, 模特儿
+modeling	n. 模特儿职业, 立体感
+modelling	n. 模特儿职业, 立体感
+modem	n. 调制解调器
+moderate	a. 适度的, 稳健的, 中等的, 节制的
+moderately	adv. 适当地, 适度地, 中庸地
+moderation	n. 缓和, 适度, 温和
+moderator	n. 主席, 会议主持人, 仲裁人
+modern	n. 现代人, 有思想的人
+modern-day	a. 现代的；当代的
+modernisation	n. <主英>=modernization
+modernise	vt.vi. (使)现代化, (使)适应现代需要
+modernism	n. 现代作风, 现代主义, 现代思想
+modernist	n. 现代主义者, 现代人, 现代主义作家
+modernity	n. 现代性, 现代状态, 现代东西
+modernization	n. 现代化
+modernize	vi. 现代化
+modest	a. 谦逊的, 羞怯的, 端庄的, 适度的
+modestly	adv. 适当地；谨慎地
+modesty	n. 谦逊, 质朴, 羞怯
+modification	n. 修正, 修饰, 修改
+modified	a. 改良的；改进的, 修改的
+modify	vt. 修正, 变更, 修饰, 缓和, 减轻
+modular	a. 模数的, 有标准组件的
+module	n. 组件, 模数
+modulus	n. 标准, 系数, 模数
+mogul	n. 大人物, 有权势的人
+moist	a. 潮湿的, 多雨的, 感伤的, 含泪的
+moisture	n. 湿气, 水分, 降雨
+moisturize	vi. 增加湿气, 增加水分
+molar	a. 磨碎的, 臼齿的, 摩尔的, 克分子的
+molasses	n. 糖蜜
+mold	n. 模子, 模型, 霉
+mole	n. 痣, 鼹鼠, 防波堤, 摩尔, 克分子
+molecular	a. 分子的, 由分子组成的
+molecule	n. 分子, 些微
+molest	vt. 妨碍, 干扰, 调戏
+molly	n. [俚]懦夫；娘娘腔的男人
+molten	a. 熔化的, 炽热的, 铸造的
+mom	n. 妈妈
+moment	n. 片刻, 瞬间, 重要, 阶段, 力矩
+momentarily	adv. 暂时地, 立刻, 随时地
+momentary	a. 瞬间的, 刹那间的
+momentous	a. 重大的, 重要的
+momentum	n. 动力, 动量
+momma	n. 妈咪
+mommy	n. 妈咪
+mon	abbr. 发动机辛烷值（Motor Octsne Numbe…
+mona	n. [动]白腹长尾猴；莫娜（女子名）
+monarch	n. 帝王, 统治者, 元首
+monarchy	n. 君主政体, 君主国, 君主政治
+monastery	n. 修道院, 僧侣
+monastic	a. 修道院的, 僧尼的, 寺院的, 庙宇的, 禁欲生活的
+monde	n. 时髦社交界, 上流社会
+monetary	a. 货币的, 金钱的
+money	n. 金钱, 一笔款, 财富, 货币, 金额
+monitor	n. 监督器, 级长, 监听员, 班长, 监视器, 告诫物
+monitoring	[计] 监控, 监督, 监视
+monk	n. 修道士, 僧侣, 和尚
+monkey	n. 猴子, 猿, 打桩锤
+mono	a. 单声道的
+monograph	n. 专题论文, 专著, 专刊
+monolithic	a. 独石的, 完全统一的, 整体的
+monologue	n. 独白, 独脚戏, 独白场面, (非正式)(贬)滔滔不绝的话
+monopolize	vt. 独占, 垄断
+monopoly	n. 垄断, 专卖权, 独占事业
+monotonous	a. 单调的, 无变化的
+monoxide	n. 一氧化物
+monsoon	n. 季风, 吹季风的季节, 雨季
+monster	n. 怪物, 恶人, 巨物
+monstrous	a. 巨大的, 畸形的, 怪异的
+montgomery	n. 蒙哥马利（姓氏）；蒙哥马利（英国郡名）
+month	n. 月
+monthly	n. 月刊
+montreal	n. 蒙特利尔（加拿大东南部港市）
+monument	n. 纪念碑, 纪念物, 石碑
+monumental	a. 纪念碑的, 做为纪念的, 不朽的
+mony	a. [英俚]许多的（等于many）
+mood	n. 心情, 气氛, 生气, 基调
+moody	a. 心情不稳的, 郁郁寡欢的, 喜怒无常的
+moon	n. 月亮, 月球, 月光
+moonlight	n. 月光
+moor	n.荒野；旷野
+moore	n. 摩尔（男子名）
+mooring	n. 系泊, 系留, 停泊处, 系船处
+moorland	n. 高沼地
+moose	n. 麋, 驼鹿
+moot	n. 大会, 模拟案件, 辩论会
+mop	n. 拖把, 鬼脸
+moral	n. 道德, 品行, 寓意
+morale	n. 士气, 道德
+morality	n. 道德, 教训, 品行
+morally	adv. 道德上, 德性上, 有道德地
+moratorium	n. 延期偿付, 暂停
+morbid	a. 致病的, 病态的, 疾病的, 可怕的
+morbidity	n. 病态, 发病, 罹病率
+more	n. 更多
+moreover	adv. 而且, 此外
+morgue	n. 陈尸所
+moribund	a. 垂死的
+morning	n. 早晨, 早上, 初期
+morph	[计] 形态, 词态
+morphine	n. 吗啡
+morphological	a. 形态的, 形态学的, 词法的
+morphology	n. 形态学, 词法, 形态
+morris	n. 莫里斯舞
+morrison	n. 莫里森（姓氏）
+morse	n. 摩尔斯电码
+mortal	n. 生物, 人类
+mortality	n. 必死的命运, 死亡数目, 死亡率
+mortar	n. 臼, 研钵, 灰泥
+mortgage	n. 抵押, 约束性义务, 抵押借款
+mortgagee	n. 承受抵押人
+mortimer	n. 莫蒂默（男子名）
+morton	n. 莫顿（男子名）
+mosaic	n. 马赛克, 镶嵌细工, 镶嵌工艺
+mosque	n. 清真寺
+mosquito	n. 蚊子
+moss	n. 苔藓, 泥沼
+most	n. 最多, 最大
+mostly	adv. 大概, 大部分, 主要
+motel	n. 汽车旅馆
+moth	n. 蛾害, 蛾, 乌头叶菜豆
+mother	n. 母亲, 修女院长
+mother-in-law	n. 婆母, 岳母
+motherhood	n. 母道, 母性, 母亲们
+motherland	n. 祖国
+motif	n. 主题, 基调, 动机, 基本图案
+motility	n. 运动性, 自动力
+motion	n. 移动, 手势, 动作, 意向, 请求, 提议
+motionless	a. 不动的, 静止的
+motivate	vt. 给与动机, 刺激, 提高...的学习欲望, 促动
+motivated	a. 有动机的, 目的明确的
+motivation	n. 动机, 刺激, 推动
+motivational	a. 激发性的
+motive	n. 动机, 目的, 主题, 基调
+motley	a. 杂色的, 穿杂色衣的, 杂乱的, 混杂的
+motor	n. 马达, 发动机, 原动力, 汽车
+motorbike	n. 机动脚踏两用车, 摩托车
+motorcycle	n. 摩托车
+motoring	n. 驾车, 乘汽车
+motorist	n. 开汽车者, 驾车旅行的人
+motorola	n. 摩托罗拉（美国主营电子的公司）
+motorway	n. 高速公路
+motto	n. 箴言, 座右铭, 警句
+mould	n. 模子, 模制品, 松软沃土, 霉
+moulding	n. 模制, 浇铸
+moult	n. 换毛, 脱毛
+mound	n. 土墩, 堤, 小山
+mount	n. 乘骑用马, 框, 衬纸, 山
+mountain	n. 山, 山脉, 大堆
+mountainous	a. 多山的, 如山的, 巨大的
+mountainside	n. 山腹, 山腰
+mountaintop	n. 山顶
+mounted	a. 安在马上的, 裱好的
+mounting	n. 装备, 衬托纸, 舞台效果, 上马
+mourn	v. 哀悼, 忧伤, 服丧
+mourner	n. 悲伤者, 哀悼者, 送葬者
+mournful	a. 悲恸的, 悲哀的, 令人惋惜的
+mourning	n. 哀痛, 居丧, 举哀, 哀悼, 丧服, 戴孝
+mouse	n. 老鼠, 胆小羞怯的人, 鼠标
+mousse	n. 奶油冻
+moustache	n. 髭, 小胡子, 触须
+mouth	n. 嘴, 口, 口腔, 口状物
+mouthful	n. 一口, 满口
+mouthpiece	n. 发话筒, 代言人, (电话)送话口
+move	n. 移动, 迁居, 步骤
+movement	n. 运动, 动作, 运转, 移动, 倾向, 变化, 活动, …
+mover	n. 移动的人, 原动力, 鼓动者
+movie	n. 电影
+moving	a. 动人的, 令人感动的, 鼓动的, 原动的, [无比较级]…
+mow	n. 草堆, 皱眉, 怪脸
+mower	n. 刈草的人, 刈草机
+mozzarella	n. 莫泽雷勒干酪(意大利产)
+mph	每小时...英里, 哩/时
+much	n. 大量, 许多, 重要的事
+muck	n. 垃圾, 肥料
+mucosa	n. 粘膜
+mucosal	[医] 粘膜的
+mucus	n. 粘液
+mud	n. 泥, 诽谤
+muddle	vt. 混合, 使微醉, 使咬字不清晰
+muddled	a. 混乱的；糊涂的；头脑昏昏然的
+muddy	a. 泥泞的, 浑浊的, 模糊的
+muffin	n. 松饼
+muffle	n. 低沉的声音, 拳击手套, 唇鼻部, 围巾, 头巾
+muffled	a. 听不清的；蒙住的
+mufti	n. 常服, 便服, 穆夫提(伊斯兰法典说明官)
+mug	n. 有柄大杯, 脸, 苦读者
+muhammad	n. 穆罕默德
+mulch	n. 覆盖物, 护根, 根篱
+mule	n. 骡, 倔强之人
+mull	n. 软薄布, 混乱
+mullet	n. 胭脂鱼
+multicolored	a. 多种色彩的, 五彩缤纷的
+multicultural	a. 融合或具有多种文化的；多种文化的
+multiculturalism	n. 多元文化
+multidimensional	a. 多面的, 多维的
+multidisciplinary	a. 多学科的
+multilateral	a. 多边的, 多国的
+multimedia	n. 多媒体
+multimillionaire	n. 大富豪, 千万富翁
+multinational	a. 多国的, 跨国公司的
+multiparty	a. 多党的,包括多党的,包含多党党员的, 导致多党并存的选举…
+multiple	n. 倍数, 并联
+multiplication	n. 乘法, 增加, 乘法运算
+multiplicity	n. 相重性, 多重性, 多样
+multiplier	n. 增殖者, 倍加器, 乘数
+multiply	v. 繁殖, 乘, 增加
+multitude	n. 多数, 群众
+multivariate	[计] 多元
+mum	n. 菊花, 沉默
+mumble	n. 喃喃而语, 咕哝
+mummy	n. 木乃伊, 瘦而干瘪之人, 妈咪
+munch	v. 用力咀嚼, 大声咀嚼
+mundane	a. 现世的, 世俗的, 宇宙的
+mungo	n. 短弹毛
+municipal	a. 市政的, 自治区的, 内政的
+municipality	n. 自治区, 市当局, 市民
+munitions	n. 军火, 军需品
+mural	a. 壁的, 壁上的, 壁似的
+murder	n. 谋杀
+murdered	v. 糟蹋( murder的过去式和过去分词 ); （尤指在团…
+murderer	n. 凶手, 杀人者, 谋害者
+murderous	a. 凶狠的, 杀人的, 致命的
+muriel	n. 穆里尔（女子名）
+murky	a. 黝暗的, 阴沉的, 朦胧的
+murmur	n. 低语, 低声的怨言
+murphy	n. 马铃薯
+murray	n. 默里（男子名）；墨累河（澳大利亚东南部一条河流）
+muscle	n. 肌肉, 臂力
+muscular	a. 强壮的, 肌肉发达的, 有力的
+muse	n. 沉思, 冥想
+museum	n. 博物馆
+mushroom	n. 蘑菇形物, 蘑菇, 暴发户
+music	n. 音乐, 乐曲
+musical	n. 音乐片, 音乐舞台剧
+musically	adv. 音乐上
+musician	n. 音乐家, 乐师, 作曲家
+musket	n. 火枪
+mussel	n. 贻贝, 珠蚌
+mussels	n. 淡菜；贻贝（mussel的复数）；双壳类
+must	n. 必须, 未发酵葡萄汁, 绝对必要的事物
+mustache	n. 髭, 胡子
+mustard	n. 芥末, 芥菜, 强烈的兴趣
+muster	n. 召集, 集合, 检阅, 清单, 花名册, 样品
+mutant	n. 突变体
+mutate	vi. 变化, 产生变异, 变化元音
+mutation	n. 变化, 突变, 元音变化
+mute	n. 哑子, 哑音字母, 弱音器
+muted	a. 变弱了的, 变柔和了的
+mutilate	vt. 切断, 使残废, 使不完整
+mutiny	n. 叛变, 兵变
+mutter	n. 喃喃低语
+mutual	a. 相互的, 共有的
+mutually	adv. 互相地, 互助
+muzzle	n. 动物之鼻口, 口套, 枪口
+my	pron. 我的
+myriad	n. 无数, 无数的人(或物)
+myself	pron. 我自己, 我亲自, 我独自
+mysterious	a. 神秘的, 难解的, 不可思议的
+mysteriously	adv. 神秘地; 不可思议地; 诡秘地; 故弄玄虚地
+mystery	n. 秘密, 神秘, 奥秘
+mystic	a. 神秘的, 奥秘的
+mystical	a. 神秘的, 奥秘的
+mystify	vt. 使神秘化, 使难解, 迷惑
+mystique	n. 神秘的气氛, 奥秘, 秘诀
+myth	n. 神话, 虚构的事, 虚构的人
+mythic	a. 神话的, 存在于神话中的, 神话式的, 不真实的, 虚构…
+mythical	a. 神话的, 存在于神话中的, 神话式的, 不真实的, 虚构…
+mythology	n. 神话
