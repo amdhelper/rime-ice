@@ -30,6 +30,10 @@ function M.init(env)
 end
 
 function M.func(input, seg, env)
+    -- 🔥 时间日期/时间戳候选开关（CyIME 对标 P1-5，2026-12-26）：
+    -- 开关 datetime_candidates（schema switches，默认开）关掉时整块静默；
+    -- 老用户 custom 还没补到开关时 get_option 返回 false —— 由 rimi-patch-custom 幂等补齐。
+    if not env.engine.context:get_option('datetime_candidates') then return end
     -- 日期
     if (input == M.date) then
         local current_time = os.time()
